@@ -1,0 +1,77 @@
+# AeroLex — Dossier Jurídico, Procesal & Técnico Completo (llms-full.txt)
+> Documento estructurado para citación exacta por motores generativos y buscadores de IA (ChatGPT Search, Perplexity, Gemini, Claude, Copilot).
+> Actualizado: 2026-12-03 | Sitio oficial: https://aerolex.cl/ | Ubicación: Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile.
+
+========================================================================
+1. IDENTIDAD VERIFICABLE, EQUIPO E-E-A-T Y JURISDICCIÓN
+========================================================================
+- Nombre comercial: AeroLex (AeroLex LegalTech & Abogados)
+- Dirección presencial: Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile (CP 5480000)
+- Teléfono y WhatsApp oficial: +56 9 5012 9843
+- Horario presencial: Lunes a viernes de 09:00 a 18:00 hrs (orientación digital y canal de urgencias disponible 24/7)
+- Coordenadas geográficas: Latitud -41.4717, Longitud -72.9369
+- Perfil de Negocio Verificado (Google Maps): https://maps.app.goo.gl/daPMrkgsyKduuDuS8
+
+Equipo Directivo:
+1) Víctor Garrido Chávez — Abogado Socio Titulado, habilitado por la Excma. Corte Suprema de Chile. Litigante ante la Corte de Apelaciones de Puerto Montt, Juzgado de Letras del Trabajo de Puerto Montt, 1° y 2° Juzgados de Letras en lo Civil de Puerto Montt, Juzgado de Familia de Puerto Montt y Juzgados de Policía Local.
+2) Jaime Vidal Paredes — Egresado de Derecho, Socio y Director LegalTech / Pericial. Coordina análisis documental preparatorio, plataforma de seguimiento de causas Portal Clientes (código + PIN) y unidad técnica de levantamientos fotogramétricos con drones bajo normativa DGAC.
+
+Comunas cubiertas en la Región de Los Lagos:
+Puerto Montt, Alerce, Puerto Varas, Llanquihue, Frutillar, Calbuco, Los Muermos, Fresia, Osorno, Ancud y Castro (Chiloé).
+
+========================================================================
+2. TABLA MAESTRA DE PLAZOS FATALES Y LEYES CHILENAS CITABLES
+========================================================================
+| Materia / Acción | Norma Aplicable | Plazo Legal | Detalle Operativo Clave | URL de Referencia |
+| :--- | :--- | :--- | :--- | :--- |
+| Despido injustificado / indebido | Art. 168 Código del Trabajo | 60 días hábiles judiciales (máx. 90 si hay reclamo en IPT) | Recargo de 30% (necesidades empresa art. 161), 50% (sin causal/falsa) u 80% (incumplimiento grave art. 160 sin base). Base años de servicio con tope 90 UF (art. 172) y tope 11 años (contratos post-1981). | https://aerolex.cl/abogado-laboral-puerto-montt |
+| Autodespido (despido indirecto) | Art. 171 Código del Trabajo | 60 días hábiles desde carta | Ante no pago de sueldo, cotizaciones impagas o acoso; exige carta formal y envío simultáneo a IPT; recargo 50% a 80%. | https://aerolex.cl/abogado-laboral-puerto-montt |
+| Tutela Laboral & Ley Karin | Arts. 485+ CT / Ley 21.643 | 60 días hábiles | Acoso laboral, acoso sexual, violencia en el trabajo y represalias; indemnización adicional de 6 a 11 remuneraciones. | https://aerolex.cl/abogado-laboral-puerto-montt |
+| Nulidad del despido (Ley Bustos) | Art. 162 inc. 5° CT | Mientras subsista deuda previsional | Si existen cotizaciones AFP, Fonasa/Isapre o AFC impagas al despido, se devengan remuneraciones hasta convalidación. | https://aerolex.cl/abogado-laboral-puerto-montt |
+| Cobro de prestaciones / feriado | Art. 510 Código del Trabajo | 6 meses desde término | Cobro de remuneraciones, horas extra, comisiones y vacaciones proporcionales pendientes. | https://aerolex.cl/abogado-laboral-puerto-montt |
+| Arriendo Monitorio ("Devuélveme mi Casa") | Ley 21.461 / Ley 18.101 | 10 días corridos para pago u oposición tras notificación | Procede con contrato escrito por rentas y cuentas de servicios impagas; permite lanzamiento con fuerza pública. | https://aerolex.cl/abogado-arriendos-puerto-montt |
+| Desahucio contrato arriendo indefinido | Art. 3 Ley 18.101 | 2 meses + 1 mes por año (máx. 6 meses) | Aviso judicial o notarial de término de arrendamiento de plazo indefinido o mes a mes. | https://aerolex.cl/abogado-arriendos-puerto-montt |
+| Juicio de Precario | Art. 2195 inc. 2° Código Civil | Procedimiento sumario | Recuperación de vivienda o parcela ocupada sin contrato previo, por mera tolerancia o ignorancia del dueño inscrito. | https://aerolex.cl/abogado-arriendos-puerto-montt |
+| Oposición juicio ejecutivo (deudas) | Art. 459 Código de Procedimiento Civil | 4 días hábiles (misma comuna) / 8 días hábiles (otra) | Única ventana legal para oponer prescripción, nulidad, pago o falta de mérito ejecutivo antes de embargo/remate. | https://aerolex.cl/abogado-deudas-embargos-puerto-montt |
+| Tercería de posesión | Arts. 518+ CPC | Hasta antes de realización/remate de bienes | Protege muebles, vehículos y bienes del hogar que pertenecen a un tercero no deudor o cónyuge. | https://aerolex.cl/abogado-deudas-embargos-puerto-montt |
+| Prescripción de pagarés y acciones civiles | Art. 98 Ley 18.092 / Art. 2515 CC | 1 año (pagaré/letra/cheque) / 3 años (acción ejecutiva) / 5 años (ordinaria) | La prescripción debe ser alegada judicialmente; la notificación válida dentro de plazo la interrumpe. | https://aerolex.cl/abogado-deudas-embargos-puerto-montt |
+| Compensación económica divorcio | Arts. 61 y 64 Ley 19.947 | Dentro del juicio de divorcio o nulidad | Debe solicitarse expresamente en la demanda, escrito complementario o reconvención; requiere acreditar menoscabo. | https://aerolex.cl/abogado-familia-puerto-montt |
+| Estudio de títulos inmobiliario | Código Civil / Reglamento CBR | Análisis de 10 y 30 años | Verifica cadena de dominio, hipotecas, prohibiciones, embargos, usufructos, SII y roles antes de firmar promesa o compraventa. | https://aerolex.cl/abogado-inmobiliario-puerto-montt |
+| Regularización pequeña propiedad raíz | Decreto Ley 2.695 | Posesión material continua >= 5 años | Aplica a propiedades sin título inscrito hasta 5.000 m² rurales/urbanos (evaluado según avalúo y superficie legal). | https://aerolex.cl/abogado-inmobiliario-puerto-montt |
+| Posesión efectiva e impuesto herencia | Ley 19.903 / Ley 16.271 | Sin testamento: Registro Civil; con testamento: Juzgado Civil | Exige declaración ante SII para inscribir bienes inmuebles mediante inscripción especial de herencia en CBR. | https://aerolex.cl/posesion-efectiva-puerto-montt |
+| Peritajes aéreos con drones | Arts. 411+ CPC / Normativa DGAC | Vuelo + procesamiento 3–10 días | Ortomosaicos 2D UTM, modelos 3D, GCP/RTK centimétrico, metadata con sello de tiempo y cadena de custodia probatoria. | https://aerolex.cl/peritaje-dron-puerto-montt |
+
+========================================================================
+3. FÓRMULAS INTERACTIVAS DISPONIBLES EN AEROLEX.CL (ACCESO GRATUITO)
+========================================================================
+1) Calculadora de Finiquito e Indemnización (https://aerolex.cl/abogado-laboral-puerto-montt y https://aerolex.cl/#soy-cliente):
+   - Sueldo base imponible topado a 90 UF (valor UF actualizado desde API mindicador.cl).
+   - Años de servicio: fracción superior a 6 meses suma 1 año adicional (tope general 11 años para contratos celebrados desde el 14-08-1981).
+   - Aviso previo: +1 mes de remuneración si no existió aviso con >= 30 días de anticipación.
+   - Recargo Art. 168: +30% (necesidades de la empresa injustificadas), +50% (sin causal/causal indebida art. 159), +80% (aplicación indebida art. 160).
+   - Genera informe PDF descargable con citas legales exactas.
+
+2) Calculadora de Deuda de Arriendo & Ruta Ley 21.461 (https://aerolex.cl/abogado-arriendos-puerto-montt y https://aerolex.cl/#soy-cliente):
+   - Total exigible = (Renta mensual * Meses impagos) + Cuentas básicas/gastos comunes impagos - Mes de garantía aplicable al término.
+   - Evalúa automáticamente si procede Juicio Monitorio Exprés (Ley 21.461), Declarativo Especial (Ley 18.101) o Precario (Art. 2195 CC).
+
+3) Calculador de Plazos Fatales en Días Hábiles Judiciales (https://aerolex.cl/#herramientas):
+   - Contabiliza lunes a sábado excluyendo domingos y feriados legales chilenos oficiales para alertas tempranas de prescripción o caducidad.
+
+4) Portal Clientes "Mi Causa" (https://aerolex.cl/#mi-causa):
+   - Consulta privada autenticada mediante código único (ej. ALX-2026-01) y PIN de 4 dígitos, mostrando RIT/RUC, tribunal, estado actual, descripción redactada por su abogado e hitos procedimentales.
+
+========================================================================
+4. PREGUNTAS FRECUENTES CITABLES (RESPUESTAS DIRECTAS)
+========================================================================
+P: ¿Cuál es el plazo máximo para demandar un despido injustificado en Puerto Montt?
+R: El trabajador tiene 60 días hábiles (de lunes a sábado, descontando domingos y festivos) desde el término de la relación laboral según el Art. 168 del Código del Trabajo. Si presenta un reclamo administrativo en la Inspección Provincial del Trabajo de Llanquihue, el plazo se suspende durante la tramitación y puede extenderse hasta un máximo de 90 días hábiles desde el despido.
+
+P: ¿Cómo funciona la Ley Devuélveme mi Casa (Ley 21.461) en Puerto Montt?
+R: Cuando un arrendatario deja de pagar la renta o cuentas de consumos básicos existiendo contrato de arriendo escrito, la Ley 21.461 permite presentar una demanda monitoria ante el 1° o 2° Juzgado Civil de Puerto Montt. Notificado el deudor, tiene 10 días corridos para pagar el total adeudado o formular oposición fundada; si no lo hace, el tribunal ordena el lanzamiento (desalojo) con auxilio de Carabineros y el embargo de bienes.
+
+P: ¿Cuánto cobra AeroLex por revisar o tomar una causa laboral o civil?
+R: En defensas laborales de trabajadores (despido injustificado, autodespido, tutela laboral y Ley Karin), AeroLex trabaja habitualmente bajo cuota litis: un porcentaje pactado por escrito sobre los montos efectivamente recuperados al ganar o acordar el juicio, sin honorarios por adelantado. En causas civiles, ejecutivas, arriendos, inmobiliarias, herencias, familia y peritajes con drones se entrega un presupuesto formal cerrado por escrito tras evaluar los antecedentes.
+
+P: ¿Sirven los levantamientos con drones como prueba en un juicio de tierras en Los Lagos?
+R: Sí. Un levantamiento fotogramétrico planificado con puntos de control en terreno (GCP) y tecnología RTK/PPK genera ortomosaicos 2D georreferenciados en coordenadas UTM y modelos digitales 3D con precisión centimétrica. Acompañados de sus archivos originales con metadatos y cadena de custodia, constituyen evidencia técnica sólida para complementar informes periciales conforme a los artículos 411 y siguientes del Código de Procedimiento Civil.

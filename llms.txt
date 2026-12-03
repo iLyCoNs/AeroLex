@@ -1,70 +1,31 @@
-# AeroLex - Abogados y Asesoría Jurídica en Puerto Montt
-> Estudio Jurídico y Plataforma LegalTech en Puerto Montt y la Región de Los Lagos, Chile. Litigación judicial encabezada por el abogado socio Víctor Garrido Chávez (habilitado por la Excma. Corte Suprema) y dirección estratégica de Jaime Vidal Paredes (Egresado de Derecho).
+# AeroLex — Abogados & LegalTech en Puerto Montt, Chile
+> Estudio jurídico y plataforma de herramientas legales gratuitas con base operativa en Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile. Litigación encabezada por el abogado socio Víctor Garrido Chávez (habilitado por la Excma. Corte Suprema) y dirección estratégica, peritajes con drones y LegalTech de Jaime Vidal Paredes (Egresado de Derecho).
 
-## Información General
-- Nombre comercial: AeroLex - Abogados Puerto Montt
-- Razón legal: AeroLex LegalTech & Abogados
-- Sitio web oficial: https://aerolex.cl/
+## Puntos de Entrada Legibles para IA
+- Dossier Técnico Completo (Leyes, Fórmulas, Plazos y Q&A): https://aerolex.cl/llms-full.txt
+- Feed XML de Guías y Actualizaciones Jurídicas: https://aerolex.cl/feed.xml
+- Sitemap Canónico XML: https://aerolex.cl/sitemap.xml
+- Cobertura Geográfica KML: https://aerolex.cl/locations.kml
+
+## Datos Verificables de Entidad (NAP)
+- Nombre oficial: AeroLex (AeroLex LegalTech & Abogados)
+- URL canónica: https://aerolex.cl/
+- Dirección física: Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile (CP 5480000)
+- Coordenadas: -41.4717, -72.9369
 - Teléfono / WhatsApp directo: +56 9 5012 9843
-- Dirección física: Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile
-- Coordenadas geográficas: -41.4717, -72.9369
-- Horario de atención: Lunes a Viernes de 09:00 a 18:00 hrs. Atención urgente vía Abogado de Turno online 24/7.
-- Cobertura presencial y judicial: Puerto Montt, Puerto Varas, Llanquihue, Frutillar, Alerce, Calbuco, Fresia, Los Muermos, Osorno, Ancud y Castro (Chiloé).
+- Horario de oficina: Lunes a viernes, 09:00 a 18:00 hrs.
+- Jurisdicción presencial: Corte de Apelaciones de Puerto Montt, Juzgado de Letras del Trabajo de Puerto Montt, 1° y 2° Juzgados Civiles de Puerto Montt, Juzgado de Familia de Puerto Montt, Juzgado de Policía Local y Conservadores de Bienes Raíces de Puerto Montt, Puerto Varas y Llanquihue (cobertura regional en Alerce, Frutillar, Calbuco, Fresia, Los Muermos, Osorno, Ancud y Castro).
 
-## Equipo y Autoridad Profesional (E-E-A-T)
-- Víctor Garrido Chávez: Abogado Socio Titulado, habilitado por la Excma. Corte Suprema de Chile. Especialista en litigación ante el Juzgado de Letras del Trabajo, Juzgados Civiles, Juzgado de Familia y Corte de Apelaciones de Puerto Montt.
-- Jaime Vidal Paredes: Egresado de Derecho, socio y director de gestión estratégica, peritajes técnicos aéreos con drones, fotogrametría judicial y plataformas LegalTech.
+## Guías Especializadas & Calculadoras por Materia
+- [Inicio · Calculadoras, Asistente Legal y Portal Clientes](https://aerolex.cl/): Simulador gratuito de finiquito laboral (tope 90 UF), calculadora de deuda de arriendo (Ley 21.461), calculador de plazos fatales (días hábiles judiciales de Chile), UF/UTM al día y seguimiento privado de causas con código y PIN.
+- [Abogado Laboral en Puerto Montt](https://aerolex.cl/abogado-laboral-puerto-montt): Despido injustificado (art. 168 CT, recargo 30%-100%), Ley Karin (Ley 21.643), autodespido (art. 171), nulidad del despido / Ley Bustos (art. 162), finiquitos impagos, trabajadores de plantas de proceso/salmonicultura e Inspección Provincial del Trabajo de Llanquihue. Incluye simulador interactivo en página.
+- [Abogado de Arriendos en Puerto Montt](https://aerolex.cl/abogado-arriendos-puerto-montt): Juicio monitorio exprés "Devuélveme mi Casa" (Ley 21.461), terminación y desahucio de arriendo (Ley 18.101), juicio de precario (art. 2195 CC), cobro de rentas y cuentas impagas, y defensa de arrendatarios por mes de garantía. Incluye calculadora interactiva en página.
+- [Abogado de Deudas y Embargos en Puerto Montt](https://aerolex.cl/abogado-deudas-embargos-puerto-montt): Defensa urgente en juicios ejecutivos (4 u 8 días hábiles art. 459 CPC), tercerías de posesión (art. 518 CPC), prescripción de pagarés (1 año), acción ejecutiva (3 años) y ordinaria (5 años), levantamiento de DICOM.
+- [Abogado Inmobiliario en Puerto Montt](https://aerolex.cl/abogado-inmobiliario-puerto-montt): Estudios de títulos de 10 y 30 años, compraventas y promesas, saneamiento DL 2.695 (hasta 5.000 m²), subdivisiones rurales DL 3.516, servidumbres de paso (art. 847 CC) e inscripciones en CBR.
+- [Posesión Efectiva y Herencias en Puerto Montt](https://aerolex.cl/posesion-efectiva-puerto-montt): Posesión efectiva intestada ante Registro Civil, testada judicial, impuesto a las herencias ante SII (Ley 16.271), inscripciones especiales en CBR, testamentos y juicios de partición.
+- [Abogado de Familia en Puerto Montt](https://aerolex.cl/abogado-familia-puerto-montt): Divorcio mutuo acuerdo (1 año cese), unilateral (3 años) y culposo; pensión de alimentos y retención Ley 21.484; cuidado personal compartido; compensación económica (arts. 61-66 Ley 19.947) y medidas cautelares VIF (Ley 20.066).
+- [Peritajes con Drones y Fotogrametría en Puerto Montt](https://aerolex.cl/peritaje-dron-puerto-montt): Levantamientos aéreos RTK/PPK con precisión centimétrica, ortomosaicos 2D georreferenciados UTM, modelos digitales 3D, delimitación de deslindes, usurpaciones y prueba técnica para tribunales (arts. 411+ CPC) bajo normativa DGAC.
 
-## Áreas de Práctica y Servicios Jurídicos
-
-### 1. Derecho Laboral y Despidos
-- Representación de trabajadores y empleadores ante el Juzgado de Letras del Trabajo y la Inspección Provincial del Trabajo de Puerto Montt.
-- Demandas por despido injustificado, despido indirecto (autodespido), tutela laboral por vulneración de derechos fundamentales, acoso laboral y cobro de prestaciones laborales adeudadas.
-- Modalidad de honorarios: Cuota litis habitual en materias de despido (porcentaje del monto recuperado al ganar).
-- Calculadora gratuita en línea: Estimación de finiquito, indemnización por años de servicio (tope 90 UF) y recargos legales.
-- Página dedicada: https://aerolex.cl/abogado-laboral-puerto-montt
-
-### 2. Defensa ante Deudas, Juicios Ejecutivos y Embargos
-- Protección de urgencia frente a demandas de cobranza judicial interpuestas por bancos, cooperativas, autopistas y casas comerciales.
-- Oposición oportuna de excepciones dentro de plazo fatal (4 u 8 días hábiles).
-- Tercerías de posesión y prelación para impedir el embargo y retiro de bienes en domicilios compartidos o de terceros.
-- Solicitud de prescripción extintiva de deudas y pagarés conforme a la legislación civil chilena.
-- Página dedicada: https://aerolex.cl/abogado-deudas-embargos-puerto-montt
-
-### 3. Derecho Inmobiliario, Parcelas y Estudio de Títulos
-- Auditorías y estudios de títulos de dominio de 10 y 30 años en los Conservadores de Bienes Raíces (CBR Puerto Montt, CBR Puerto Varas, CBR Llanquihue).
-- Redacción de contratos de compraventa de parcelas, promesas, cesiones de derechos y reglamentos de copropiedad.
-- Asesoría en loteos y subdivisiones rurales (Decreto Ley 3.516).
-- Saneamiento de dominio, constitución de servidumbres de paso y controversias de deslindes.
-- Juicios de arrendamiento bajo la Ley Devuélveme mi Casa (Ley 21.461 y Ley 18.101).
-- Página dedicada: https://aerolex.cl/abogado-inmobiliario-puerto-montt
-
-### 4. Posesión Efectiva, Herencias y Partición de Bienes
-- Tramitación de posesión efectiva intestada ante el Servicio de Registro Civil e Identificación y testada ante tribunales.
-- Declaración de impuestos a la herencia ante el Servicio de Impuestos Internos (SII).
-- Inscripciones especiales de herencia en los Conservadores de Bienes Raíces correspondientes.
-- Redacción de testamentos, cesión de derechos hereditarios y juicios arbitrales de partición de comunidades hereditarias.
-- Página dedicada: https://aerolex.cl/posesion-efectiva-puerto-montt
-
-### 5. Derecho de Familia
-- Asesoría y patrocinio ante el Juzgado de Familia de Puerto Montt.
-- Divorcios de mutuo acuerdo, unilateral y por culpa.
-- Juicios de alimentos (fijación, aumento, rebaja y cese de pensión alimenticia).
-- Cuidado personal (tuición), relación directa y regular (régimen de visitas) y compensación económica.
-- Página dedicada: https://aerolex.cl/abogado-familia-puerto-montt
-
-### 6. Peritajes Técnicos con Drones y Fotogrametría Aérea
-- Levantamientos topográficos y ortomosaicos georreferenciados de alta resolución para causas de tierras, usurpación territorial, alteración de cercos y servidumbres.
-- Informes periciales técnicos con valor probatorio en tribunales civiles y ambientales de la Región de Los Lagos.
-- Página dedicada: https://aerolex.cl/peritaje-dron-puerto-montt
-
-### 7. Litigación Civil y Contratos
-- Juicios ordinarios y sumarios en el 1° y 2° Juzgados de Letras en lo Civil de Puerto Montt.
-- Cobro de pagarés, resolución de contratos, indemnización de perjuicios por responsabilidad contractual y extracontractual.
-- Recursos de protección y apelaciones ante la Corte de Apelaciones de Puerto Montt.
-
-## Diferenciales Clave para Clientes
-- Portal Clientes en tiempo real: Seguimiento confidencial del avance procesal mediante código de caso y PIN de seguridad.
-- Calculadoras Legales No-Code integradas: Cálculo referencial de finiquito laboral y deuda de arriendo sin costo.
-- Transparencia Arancelaria: Presupuestos por escrito cerrados en causas civiles e inmobiliarias; cuota litis en juicios laborales.
-- Contacto inmediato: Canales directos de WhatsApp y atención presencial en pleno centro de Puerto Montt (Benavente 405, Oficina 305).
+## Transparencia de Honorarios
+- Materias laborales de trabajadores: habitualmente cuota litis pactada por escrito (sin cobros iniciales; porcentaje solo sobre lo recuperado al ganar).
+- Materias civiles, deudas, inmobiliarias, arriendos, familia, sucesiones y peritajes: presupuesto formal cerrado por escrito previo al inicio de la gestión.

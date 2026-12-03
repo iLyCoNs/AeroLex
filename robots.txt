@@ -1,31 +1,86 @@
-User-agent: *
+# AeroLex · Control Granular de Rastreo Web, Motores de Búsqueda e IA
+
+# ── MOTORES DE BÚSQUEDA TRADICIONALES (INDEXACIÓN PRIORITARIA) ─────────────
+User-agent: Googlebot
+Allow: /
+Allow: /assets/
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
+User-agent: Googlebot-Image
+Allow: /logo.png
+Allow: /favicon-192x192.png
+Allow: /favicon-512x512.png
+
+User-agent: Bingbot
+Allow: /
+Allow: /assets/
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Allow: /assets/
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
+# ── MOTORES DE BÚSQUEDA CON IA EN VIVO (GEO / AEO / LLMO) ─────────────────
+User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin
 Disallow: /admin.html
-Disallow: /api/admin
+Disallow: /api/
 
-# AI Search & Large Language Models Crawlers
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+
 User-agent: GPTBot
 Allow: /
 Disallow: /admin
 Disallow: /admin.html
-Disallow: /api/admin
-
-User-agent: ChatGPT-User
-Allow: /
+Disallow: /api/
 
 User-agent: Google-Extended
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
-# Sitemaps Oficiales
+# ── REGLA GENERAL & PROTECCIÓN DE PRESUPUESTO DE RASTREO ───────────────────
+User-agent: *
+Allow: /
+Allow: /assets/
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /BACKUP/
+Disallow: /scripts/
+Disallow: /cloudflare/
+Disallow: /cases.json
+Disallow: /desktop-licenses-admin.js
+Disallow: /*?*gclid=
+Disallow: /*?*fbclid=
+Disallow: /*?*msclkid=
+Disallow: /*?*utm_
+
+# ── SITEMAPS OFICIALES & FEED RSS ──────────────────────────────────────────
 Sitemap: https://aerolex.cl/sitemap.xml
 Sitemap: https://aerolex.cl/geositemap.xml
