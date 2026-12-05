@@ -5,8 +5,9 @@ const assert = require('node:assert/strict');
 const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 const geositemap = fs.readFileSync('geositemap.xml', 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-assert(urls.length >= 8, `Expected >= 8 URLs in sitemap.xml, got ${urls.length}`);
-assert.equal(geositemap.includes('abogado-arriendos-puerto-montt'), true, 'geositemap includes arriendos');
+assert(urls.length >= 14, `Expected >= 14 URLs in sitemap.xml, got ${urls.length}`);
+assert.equal(geositemap.includes('reserva-derechos-finiquito-puerto-montt'), true, 'geositemap includes reserva-derechos');
+assert.equal(geositemap.includes('abogado-choques-jpl-puerto-montt'), true, 'geositemap includes choques-jpl');
 
 const titles = new Set();
 for (const url of urls) {
