@@ -5,9 +5,10 @@ const assert = require('node:assert/strict');
 const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 const geositemap = fs.readFileSync('geositemap.xml', 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-assert(urls.length >= 14, `Expected >= 14 URLs in sitemap.xml, got ${urls.length}`);
+assert(urls.length >= 15, `Expected >= 15 URLs in sitemap.xml, got ${urls.length}`);
 assert.equal(geositemap.includes('reserva-derechos-finiquito-puerto-montt'), true, 'geositemap includes reserva-derechos');
 assert.equal(geositemap.includes('abogado-choques-jpl-puerto-montt'), true, 'geositemap includes choques-jpl');
+assert.equal(geositemap.includes('escritos-y-contratos-gratis-puerto-montt'), true, 'geositemap includes escritos gratis');
 
 const titles = new Set();
 for (const url of urls) {
@@ -40,9 +41,22 @@ for (const url of urls) {
   }
 }
 
-// Validate external deferred home runtime
+// Validate external deferred home runtime & tracking + WebP logo + 6 Word templates
 assert(fs.existsSync('assets/home-core.js'), 'assets/home-core.js must exist');
 new vm.Script(fs.readFileSync('assets/home-core.js', 'utf8'), { filename: 'assets/home-core.js' });
+assert(fs.existsSync('assets/aerolex-tracking.js'), 'assets/aerolex-tracking.js must exist');
+new vm.Script(fs.readFileSync('assets/aerolex-tracking.js', 'utf8'), { filename: 'assets/aerolex-tracking.js' });
+assert(fs.existsSync('assets/logo.webp') && fs.statSync('assets/logo.webp').size < 60000, 'lightweight WebP logo required');
+for (const docx of [
+  'plantillas/poder-simple-chile-aerolex.docx',
+  'plantillas/contrato-arriendo-ley-21461-puerto-montt.docx',
+  'plantillas/reserva-derechos-finiquito-afc-ley19728.docx',
+  'plantillas/carta-autodespido-despido-indirecto-art171.docx',
+  'plantillas/carta-aviso-termino-arriendo-desahucio.docx',
+  'plantillas/solicitud-retencion-deuda-alimentos-afp-ley21484.docx'
+]) {
+  assert(fs.existsSync(docx) && fs.statSync(docx).size > 1000, `Missing docx template ${docx}`);
+}
 
 // Validate GEO / AEO / LLMO machine-readable artifacts
 const robots = fs.readFileSync('robots.txt', 'utf8');

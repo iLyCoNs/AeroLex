@@ -22,6 +22,14 @@
       ]
     },
     {
+      "source": "/plantillas/(.*\\.docx)",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document" },
+        { "key": "Content-Disposition", "value": "attachment" },
+        { "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }
+      ]
+    },
+    {
       "source": "/(llms\\.txt|llms-full\\.txt)",
       "headers": [
         { "key": "Content-Type", "value": "text/plain; charset=utf-8" },

@@ -8,6 +8,7 @@ module.exports = {
     './como-saber-si-tengo-demanda-puerto-montt.html',
     './regularizacion-terrenos-loteos-puerto-montt.html',
     './pension-alimentos-pago-efectivo-puerto-montt.html',
+    './escritos-y-contratos-gratis-puerto-montt.html',
     './soy-cliente.js',
     './procedures.js',
     './assets/home-core.js'

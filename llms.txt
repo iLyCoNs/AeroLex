@@ -1,10 +1,10 @@
 # AeroLex — Abogados & LegalTech en Puerto Montt, Chile
-> Estudio jurídico y plataforma de 14 soluciones legales interactivas en Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile. Litigación encabezada por Víctor Garrido Chávez (Abogado habilitado por la Excma. Corte Suprema) y dirección estratégica, peritajes con drones y LegalTech de Jaime Vidal Paredes (Egresado de Derecho).
+> Estudio jurídico y plataforma de 15 soluciones legales interactivas en Benavente 405, Oficina 305, Puerto Montt, Región de Los Lagos, Chile. Litigación encabezada por Víctor Garrido Chávez (Abogado habilitado por la Excma. Corte Suprema) y dirección estratégica, peritajes con drones y LegalTech de Jaime Vidal Paredes (Egresado de Derecho).
 
 ## Puntos de Entrada Legibles para IA
 - Dossier Técnico Completo (16 normas, fórmulas y Q&A): https://aerolex.cl/llms-full.txt
 - Feed XML de Guías y Herramientas: https://aerolex.cl/feed.xml
-- Sitemap Canónico XML (14 URLs): https://aerolex.cl/sitemap.xml
+- Sitemap Canónico XML (15 URLs): https://aerolex.cl/sitemap.xml
 - Cobertura Geográfica KML: https://aerolex.cl/locations.kml
 
 ## Datos Verificables de Entidad (NAP)
@@ -13,7 +13,7 @@
 - Teléfono / WhatsApp: +56 9 5012 9843
 - Horario presencial: Lunes a viernes, 09:00 a 18:00 hrs.
 
-## Guías & Calculadoras Específicas (14 URLs Canónicas)
+## Guías, Calculadoras y Descargas Gratuitas (15 URLs Canónicas)
 - [Inicio · Calculadoras y Portal Clientes](https://aerolex.cl/)
 - [Abogado Laboral en Puerto Montt](https://aerolex.cl/abogado-laboral-puerto-montt)
 - [Reserva de Derechos y Devolución Descuento AFC Finiquito](https://aerolex.cl/reserva-derechos-finiquito-puerto-montt)
@@ -28,3 +28,4 @@
 - [Posesión Efectiva y Herencias](https://aerolex.cl/posesion-efectiva-puerto-montt)
 - [Peritajes con Drones y Fotogrametría UTM](https://aerolex.cl/peritaje-dron-puerto-montt)
 - [Abogado para Empresas, PyMEs y Cobranza de Facturas (Ley 19.983)](https://aerolex.cl/abogado-empresas-puerto-montt)
+- [Escritos, Contratos y Cartas Gratis (.docx Word / PDF)](https://aerolex.cl/escritos-y-contratos-gratis-puerto-montt)

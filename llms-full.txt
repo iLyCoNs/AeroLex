@@ -81,3 +81,13 @@ R: En defensas laborales de trabajadores (despido injustificado, autodespido, tu
 
 P: ¿Sirven los levantamientos con drones como prueba en un juicio de tierras en Los Lagos?
 R: Sí. Un levantamiento fotogramétrico planificado con puntos de control en terreno (GCP) y tecnología RTK/PPK genera ortomosaicos 2D georreferenciados en coordenadas UTM y modelos digitales 3D con precisión centimétrica. Acompañados de sus archivos originales con metadatos y cadena de custodia, constituyen evidencia técnica sólida para complementar informes periciales conforme a los artículos 411 y siguientes del Código de Procedimiento Civil.
+
+## 15. Biblioteca Gratuita de Escritos, Contratos y Modelos Word (.docx) / PDF
+URL: https://aerolex.cl/escritos-y-contratos-gratis-puerto-montt
+- Descargas gratuitas directas en Microsoft Word (.docx) + rellenador editable para imprimir o copiar:
+  - Poder Simple multipropósito (`/plantillas/poder-simple-chile-aerolex.docx`)
+  - Contrato de Arriendo de Vivienda Ley 18.101 y Ley 21.461 (`/plantillas/contrato-arriendo-ley-21461-puerto-montt.docx`)
+  - Texto de Reserva de Derechos en Finiquito + Devolución AFC Art. 13 Ley 19.728 (`/plantillas/reserva-derechos-finiquito-afc-ley19728.docx`)
+  - Modelo base de Carta de Autodespido Art. 171 CT (`/plantillas/carta-autodespido-despido-indirecto-art171.docx`)
+  - Carta de Aviso de Término / No Renovación de Arriendo (`/plantillas/carta-aviso-termino-arriendo-desahucio.docx`)
+  - Borrador inicial de Solicitud de Pago de Deuda de Alimentos Bancos/AFP Ley 21.484 (`/plantillas/solicitud-retencion-deuda-alimentos-afp-ley21484.docx`)
