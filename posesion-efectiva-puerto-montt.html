@@ -33,15 +33,8 @@
     <meta name="twitter:title" content="Posesión Efectiva y Herencias en Puerto Montt | AeroLex">
     <meta name="twitter:description" content="Trámite completo de herencias: posesión efectiva, SII, CBR y partición. Atención en Puerto Montt y Región de Los Lagos.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -106,14 +99,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -122,7 +115,7 @@
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
             <a href="/#contacto" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Contacto</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20tramitar%20una%20posesi%C3%B3n%20efectiva%20o%20herencia" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20tramitar%20una%20posesi%C3%B3n%20efectiva%20o%20herencia" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Consultar ahora
         </a>
     </div>
@@ -147,7 +140,7 @@
             <strong>Respuesta directa:</strong> Para disponer de casas, terrenos o fondos tras un fallecimiento en Puerto Montt se requiere completar 3 etapas obligatorias: <strong>1) Posesión efectiva</strong> (en el Registro Civil si no hubo testamento, o ante el Juzgado Civil si existe testamento); <strong>2) Impuesto a la herencia</strong> ante el SII (Ley 16.271, incluso en tramos exentos); y <strong>3) Inscripción especial de herencia</strong> en el Conservador de Bienes Raíces.
         </div>
         <div class="flex flex-wrap gap-3 mt-6">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20asesor%C3%ADa%20para%20una%20posesi%C3%B3n%20efectiva" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 text-[14px]">
+            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20asesor%C3%ADa%20para%20una%20posesi%C3%B3n%20efectiva" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14px]">
                 <i class="fab fa-whatsapp text-base"></i> Iniciar mi trámite de herencia
             </a>
             <a href="/#soy-cliente" class="bg-white border border-gray-200 text-mac-dark font-bold px-5 py-3 rounded-xl shadow-sm hover:shadow-md hover:border-mac-dark/40 transition flex items-center gap-2 text-[14px]">
@@ -255,27 +248,27 @@
     <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">Preguntas frecuentes sobre herencias</h2>
     <div class="space-y-3 max-w-4xl">
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto demora una posesión efectiva?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto demora una posesión efectiva?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">La posesión efectiva intestada tramitada en el Registro Civil suele resolverse en semanas o pocos meses, según la carga del servicio y la completitud de los certificados. La posesión efectiva testada o con conflictos se tramita en tribunales y puede extenderse más. Después vienen el impuesto a las herencias y la inscripción en el Conservador de Bienes Raíces.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué documentos se necesitan para iniciar una posesión efectiva?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué documentos se necesitan para iniciar una posesión efectiva?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Certificado de defunción del causante; certificados de nacimiento y matrimonio (o acuerdo de unión civil) que acrediten a los herederos; cédulas de identidad; individualización de los bienes (roles, fojas, números de inscripción, vehículos, cuentas) y testamento si existe. Sin testamento, la calidad de heredero se acredita con los certificados del Registro Civil.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Siempre hay que pagar impuesto a la herencia?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Siempre hay que pagar impuesto a la herencia?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">No siempre. El impuesto a las herencias, asignaciones y donaciones (Ley 16.271) se aplica por tramos progresivos sobre el valor de lo recibido y considera tramos exentos. Aun cuando el impuesto resulte cero, en ciertos casos debe presentarse la declaración ante el SII. La inscripción en el Conservador exige tener el trámite tributario resuelto.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué pasa si los herederos no se ponen de acuerdo?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué pasa si los herederos no se ponen de acuerdo?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Si existe desacuerdo, el camino es el juicio de partición ante el tribunal civil, donde un árbitro partidor (abogado) ordena el inventario, avalúa los bienes, forma los lotes y adjudica a cada heredero. Mientras no haya partición, todos son dueños proindiviso y ninguno puede vender por sí solo la propiedad completa.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Puedo vender mi parte de la herencia antes de la partición?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Puedo vender mi parte de la herencia antes de la partición?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Sí, mediante una cesión de derechos hereditarios, otorgada por escritura pública y notificada a los demás herederos. Conviene hacerla con asesoría: el cesionario compra una cuota sobre bienes aún no divididos, con los riesgos que ello implica. En muchos casos es preferible primero tramitar la posesión efectiva y la partición.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Y si la casa está a nombre del fallecido y necesito venderla?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Y si la casa está a nombre del fallecido y necesito venderla?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Primero debe hacerse la posesión efectiva, inscribirse el dominio en el Conservador de Bienes Raíces a nombre de los herederos y, si son varios, efectuar la partición o acordar la venta unánime. Con esos pasos la venta es segura y el comprador puede inscribir sin problemas. Existen caminos abreviados según el caso: consúltenos.</p>
         </details>
     </div>
@@ -304,7 +297,7 @@
         <h2 class="text-2xl md:text-3xl font-black tracking-tight mb-3">Ordene su herencia con respaldo legal</h2>
         <p class="text-white/70 text-[14.5px] max-w-2xl mx-auto mb-6">Cuéntenos su caso y le explicaremos qué trámite corresponde, cuánto demora y cuánto cuesta, sin letra chica.</p>
         <div class="flex flex-wrap justify-center gap-3">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20tengo%20una%20herencia%20para%20tramitar" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fa855] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Hablar por WhatsApp</a>
+            <a href="https://wa.me/56950129843?text=Hola%2C%20tengo%20una%20herencia%20para%20tramitar" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Hablar por WhatsApp</a>
             <a href="/abogado-inmobiliario-puerto-montt" class="bg-white/10 border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl hover:bg-white/20 transition flex items-center gap-2 text-[14.5px]"><i class="fas fa-house-chimney"></i> Vender una propiedad heredada</a>
         </div>
     </div>
@@ -348,7 +341,7 @@
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
         <div>
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3">
             <p class="text-mac-dark/70 leading-relaxed">Estudio jurídico y LegalTech en Puerto Montt, Región de Los Lagos. Asesoría laboral, civil, inmobiliaria, de familia, sucesoria y peritajes con drones.</p>
             <address class="not-italic text-mac-dark/60 mt-3 leading-relaxed">Benavente 405, Oficina 305<br>Puerto Montt, Chile · CP 5480000<br>Lun a Vie 09:00 - 18:00</address>
         </div>
@@ -373,7 +366,7 @@
             </ul>
         </div>
     </div>
-    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-400">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
+    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-600">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
 </footer>
 
 </body>

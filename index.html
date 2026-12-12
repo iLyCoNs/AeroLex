@@ -513,18 +513,8 @@
       ]
     }
     </script>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://chatbot-ad-mocha.vercel.app/vibe-copilot.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <link rel="stylesheet" href="https://chatbot-ad-mocha.vercel.app/vibe-copilot.css">
-    </noscript>
-
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
 
     <style>
@@ -539,10 +529,10 @@
 
         .glass-effect { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(25px); border: 1px solid rgba(255, 255, 255, 1); }
         .sidebar-item { transition: all 0.3s ease; border-left: 3px solid transparent; }
-        .sidebar-item.active { background: #ffffff; color: #1D1D1F; font-weight: 700; border-left-color: #788C9F; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
+        .sidebar-item.active { background: #ffffff; color: #1D1D1F; font-weight: 700; border-left-color: #4A6075; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
 
         .service-widget { background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%); border: 1px solid rgba(200, 210, 220, 0.4); border-radius: 16px; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; position: relative; overflow: hidden; }
-        .service-widget:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(0,0,0,0.05); border-color: #788C9F; }
+        .service-widget:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(0,0,0,0.05); border-color: #4A6075; }
 
         /* IA Modal Nativo */
         dialog::backdrop { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(5px); }
@@ -566,7 +556,7 @@
         .hide-scrollbar::-webkit-scrollbar { display: none; }
         .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-        .btn-wa-final { display: flex; align-items: center; justify-content: center; gap: 8px; background: #25D366; color: white; padding: 14px; border-radius: 10px; font-weight: 600; text-decoration: none; margin-top: 15px; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25); transition: transform 0.2s;}
+        .btn-wa-final { display: flex; align-items: center; justify-content: center; gap: 8px; background: #25D366; color: #052e16; padding: 14px; border-radius: 10px; font-weight: 700; text-decoration: none; margin-top: 15px; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25); transition: transform 0.2s;}
         .btn-wa-final:hover { transform: translateY(-2px); }
 
         /* Timeline para Rastreo de Causas */
@@ -591,13 +581,13 @@
         .quick-action-card:hover { transform: translateX(5px); border-color: #1D1D1F; box-shadow: 0 10px 22px rgba(0,0,0,0.07); }
         .quick-action-card.qa-vip { border-color: #FCD34D; background: linear-gradient(135deg, #FFFBEB, #FFFFFF); }
         .qa-icon { width: 42px; height: 42px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
-        .qa-track { background: rgba(120, 140, 159, 0.13); color: #788C9F; }
+        .qa-track { background: rgba(74, 96, 117, 0.13); color: #334155; }
         .qa-new { background: rgba(29, 29, 31, 0.08); color: #1D1D1F; }
-        .qa-wa { background: rgba(37, 211, 102, 0.13); color: #1FA855; }
+        .qa-wa { background: rgba(37, 211, 102, 0.15); color: #15803d; }
         .qa-body { flex: 1; min-width: 0; }
         .qa-title { display: block; font-weight: 700; font-size: 13.5px; color: #1D1D1F; line-height: 1.2; }
-        .qa-desc { display: block; font-size: 11.5px; color: #8A94A8; margin-top: 2px; }
-        .qa-arrow { color: #CBD5E1; font-size: 11px; transition: all 0.25s; }
+        .qa-desc { display: block; font-size: 11.5px; color: #475569; margin-top: 2px; }
+        .qa-arrow { color: #64748b; font-size: 11px; transition: all 0.25s; }
         .quick-action-card:hover .qa-arrow { color: #1D1D1F; transform: translateX(2px); }
 
         .chat-chip-grid { display: flex; flex-wrap: wrap; gap: 7px; }
@@ -607,7 +597,7 @@
         .track-form { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
         .track-form input { width: 100%; background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 11px; padding: 12px 14px; font-size: 13px; font-weight: 600; outline: none; transition: all 0.2s; color: #1D1D1F; }
         .track-form input:focus { border-color: #1D1D1F; background: #fff; box-shadow: 0 0 0 3px rgba(29,29,31,0.06); }
-        .track-form input::placeholder { font-weight: 500; color: #A5AEBE; }
+        .track-form input::placeholder { font-weight: 500; color: #64748b; }
         #track-code { font-family: ui-monospace, monospace; letter-spacing: 0.05em; text-transform: uppercase; }
         #track-pin { font-family: ui-monospace, monospace; letter-spacing: 0.35em; text-align: center; }
         .track-btn { display: flex; align-items: center; justify-content: center; gap: 8px; background: #1D1D1F; color: #fff; border: none; border-radius: 11px; padding: 13px; font-weight: 700; font-size: 13px; cursor: pointer; transition: all 0.2s; width: 100%; }
@@ -621,15 +611,15 @@
         .p-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 11.5px; font-weight: 700; padding: 10px 6px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; transition: all 0.2s; text-decoration: none; }
         .p-btn-dark { background: #1D1D1F; color: #fff; border-color: #1D1D1F; }
         .p-btn-dark:hover { background: #000; transform: translateY(-1px); }
-        .p-btn-wa { background: #25D366; color: #fff; border-color: #25D366; }
-        .p-btn-wa:hover { background: #1FA855; transform: translateY(-1px); }
+        .p-btn-wa { background: #25D366; color: #052e16; border-color: #25D366; }
+        .p-btn-wa:hover { background: #1fc45d; transform: translateY(-1px); }
 
         /* ====== HERRAMIENTAS LEGALES ====== */
-        .tool-tab { background: rgba(255,255,255,.65); border: 1px solid #E2E8F0; color: #5A6478; border-radius: 999px; padding: 8px 15px; font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all 0.2s; display: inline-flex; gap: 7px; align-items: center; white-space: nowrap; }
+        .tool-tab { background: rgba(255,255,255,.65); border: 1px solid #E2E8F0; color: #475569; border-radius: 999px; padding: 8px 15px; font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all 0.2s; display: inline-flex; gap: 7px; align-items: center; white-space: nowrap; }
         .tool-tab.active { background: #1D1D1F; color: #fff; border-color: #1D1D1F; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
         .tool-tab:hover:not(.active) { color: #1D1D1F; border-color: #CBD5E1; }
 
-        .tool-label { display: block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #8A94A8; margin-bottom: 6px; }
+        .tool-label { display: block; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #475569; margin-bottom: 6px; }
         .tool-input { width: 100%; background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 11px; padding: 11px 13px; font-size: 13px; font-weight: 600; color: #1D1D1F; outline: none; transition: all 0.2s; }
         .tool-input:focus { border-color: #1D1D1F; background: #fff; box-shadow: 0 0 0 3px rgba(29,29,31,0.06); }
 
@@ -815,14 +805,7 @@
             min-height: 0 !important;
         }
     </style>
-    <script src="procedures.js" defer></script>
-    <script src="/assets/home-core.js" defer></script>
-    <script src="soy-cliente.js" defer></script>
-<link rel="stylesheet" href="/home-refinement.css">
-<script src="/home-refinement.js" defer></script>
-<link rel="stylesheet" href="/assistant-tools.css">
-<script src="/assistant-tools.js" defer></script>
-<script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/home-app.min.js" defer></script>
 </head>
 <body class="relative flex flex-col min-h-screen">
 <a href="#inicio" class="skip-content">Ir al contenido principal</a>
@@ -835,7 +818,7 @@
             
             <!-- Logo Customizado -->
             <a href="#inicio" class="dock-brand" aria-label="AeroLex, inicio">
-                <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" fetchpriority="high" decoding="async" class="dock-logo">
+                <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" fetchpriority="high" decoding="async" class="dock-logo">
             </a>
             
             <!-- Nav de Escritorio (Oculto en móviles, visible en pantallas grandes) -->
@@ -876,7 +859,7 @@
         <div class="h-20 px-4 md:px-6 flex items-center justify-between border-b border-gray-200/50 shrink-0">
             <!-- Logo Customizado Móvil -->
             <a href="#inicio" onclick="toggleMobileMenu()" class="flex items-center" aria-label="AeroLex, volver al inicio">
-                <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" decoding="async" class="h-12 w-auto object-contain drop-shadow-sm">
+                <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" decoding="async" class="h-12 w-auto object-contain drop-shadow-sm">
             </a>
             <button type="button" onclick="toggleMobileMenu()" class="menu-toggle bg-gray-100">Cerrar</button>
         </div>
@@ -912,43 +895,10 @@
             </a>
         </nav>
         
-        <div class="p-8 text-center text-xs font-bold text-gray-400 uppercase tracking-widest shrink-0">
+        <div class="p-8 text-center text-xs font-bold text-gray-600 uppercase tracking-widest shrink-0">
             AeroLex · Ayuda legal clara
         </div>
     </div>
-
-    <!-- ASISTENTE UNIFICADO AEROLEX (Rastreo + Triaje + Contacto Directo) -->
-    <dialog id="ai-modal" class="p-0 bg-transparent w-full max-w-lg m-auto rounded-[2rem] shadow-2xl">
-        <div class="bg-white/95 backdrop-blur-3xl border border-white/50 flex flex-col h-[85vh] max-h-[650px] w-full relative overflow-hidden">
-            <div class="h-16 bg-white border-b border-gray-100 flex items-center justify-between px-4 md:px-6 shrink-0 z-10">
-                <div class="flex items-center gap-3 min-w-0">
-                    <div class="relative w-10 h-10 flex items-center justify-center shrink-0">
-                        <div class="assistant-aura"></div>
-                        <div class="assistant-core"></div>
-                        <i class="fas fa-robot relative text-white text-sm"></i>
-                        <div class="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-white rounded-full z-10"></div>
-                    </div>
-                    <div class="min-w-0">
-                        <h3 class="text-sm font-bold text-mac-dark leading-tight flex items-center gap-2">Asistente AeroLex <span id="vip-badge" class="vip-badge hidden"><i class="fas fa-bolt text-[7px]"></i>Prioritario</span></h3>
-                        <p class="text-[10px] text-mac-dark/60 uppercase tracking-widest font-semibold truncate" id="ai-subtitle">Mesa Central Inteligente</p>
-                    </div>
-                </div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                    <button onclick="goAssistantHome()" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Menú principal"><i class="fas fa-house text-xs"></i></button>
-                    <button onclick="closeAIChat()" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-mac-dark transition"><i class="fas fa-times"></i></button>
-                </div>
-            </div>
-            
-            <div id="ai-chat-log" class="flex-1 p-5 overflow-y-auto flex flex-col gap-4 bg-gray-50/50 hide-scrollbar scroll-smooth"></div>
-            <!-- Barra de Input -->
-            <form id="ai-input-form" class="p-3 bg-white border-t border-gray-100 shrink-0 flex gap-2 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] z-10">
-                <input type="text" id="ai-input" class="flex-1 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-[13px] focus:outline-none focus:border-mac-accent focus:ring-1 focus:ring-mac-accent transition" placeholder="Escriba su consulta o código ALX-2026-01..." autocomplete="off">
-                <button type="submit" id="ai-send-btn" class="w-12 h-12 bg-mac-dark text-white rounded-xl flex items-center justify-center shadow-md hover:bg-black transition-colors disabled:opacity-50" disabled>
-                    <i class="fas fa-paper-plane text-sm"></i>
-                </button>
-            </form>
-        </div>
-    </dialog>
 
     <main id="contenido-principal">
     <!-- HERO SECTION -->
@@ -1058,9 +1008,9 @@
                 <!-- Izquierda: Traffic lights Mac + Icono + Título -->
                 <div class="flex items-center gap-2 sm:gap-3">
                     <div class="flex gap-1.5 shrink-0" onclick="event.stopPropagation()">
-                        <button type="button" onclick="minimizeWindow('herramientas')" class="w-3 h-3 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
-                        <button type="button" onclick="minimizeWindow('herramientas')" class="w-3 h-3 rounded-full bg-[#FFBD2E] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
-                        <button type="button" onclick="maximizeWindow('herramientas')" class="w-3 h-3 rounded-full bg-[#27C93F] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Maximizar"></button>
+                        <button type="button" onclick="minimizeWindow('herramientas')" aria-label="Minimizar asistente legal" class="w-3 h-3 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
+                        <button type="button" onclick="minimizeWindow('herramientas')" aria-label="Contraer asistente legal" class="w-3 h-3 rounded-full bg-[#FFBD2E] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
+                        <button type="button" onclick="maximizeWindow('herramientas')" aria-label="Maximizar asistente legal" class="w-3 h-3 rounded-full bg-[#27C93F] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Maximizar"></button>
                     </div>
                     <div class="h-4 w-px bg-slate-300 hidden sm:block"></div>
                     <div class="flex items-center gap-2">
@@ -1121,8 +1071,8 @@
                     </div>
 
                     <div id="deadline-client-panel">
-                        <select id="plazo-select" class="hidden"></select>
-                        <input id="plazo-fecha" class="hidden" type="date">
+                        <select id="plazo-select" aria-label="Seleccionar situación o materia legal" class="hidden"></select>
+                        <input id="plazo-fecha" aria-label="Seleccionar fecha del hecho o notificación" class="hidden" type="date">
                         <span id="plazo-desde-label" class="hidden"></span><span id="plazo-ley" class="hidden"></span><div id="plazo-resultado" class="hidden"></div>
 
                         <!-- Stepper Interactivo y Controles de Navegación Dinámicos -->
@@ -1177,8 +1127,8 @@
                                 <!-- Barra de búsqueda rápida -->
                                 <div class="mt-4 pt-3 border-t border-sky-100/80 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
                                     <div class="relative flex-1">
-                                        <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-                                        <input type="text" id="event-search" class="w-full pl-9 pr-3 py-2 text-[12.5px] rounded-xl border border-slate-200 bg-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500" placeholder="Buscar por palabra o plazo (ej: despido, 60 días, arriendo, pensión, pagaré)..." oninput="filterEventsList(this.value)">
+                                        <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs" aria-hidden="true"></i>
+                                        <input type="text" id="event-search" aria-label="Buscar situación o plazo legal" class="w-full pl-9 pr-3 py-2 text-[12.5px] rounded-xl border border-slate-200 bg-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500" placeholder="Buscar por palabra o plazo (ej: despido, 60 días, arriendo, pensión, pagaré)..." oninput="filterEventsList(this.value)">
                                     </div>
                                 </div>
 
@@ -1207,12 +1157,12 @@
                         <div class="ind-card">
                             <div class="tool-label"><i class="fas fa-house-chimney mr-1.5 text-mac-accent"></i> Unidad de Fomento (UF)</div>
                             <div class="ind-val" id="ind-uf">$ —</div>
-                            <p class="text-[11px] text-gray-400 mt-1.5">Referencia para contratos, arriendos y compraventas</p>
+                            <p class="text-[11px] text-gray-600 mt-1.5">Referencia para contratos, arriendos y compraventas</p>
                         </div>
                         <div class="ind-card">
                             <div class="tool-label"><i class="fas fa-receipt mr-1.5 text-mac-accent"></i> Unidad Tributaria Mensual (UTM)</div>
                             <div class="ind-val" id="ind-utm">$ —</div>
-                            <p class="text-[11px] text-gray-400 mt-1.5">Base de multas, trámites y contribuciones</p>
+                            <p class="text-[11px] text-gray-600 mt-1.5">Base de multas, trámites y contribuciones</p>
                         </div>
                         <div class="ind-card">
                             <div class="tool-label"><i class="fas fa-right-left mr-1.5 text-mac-accent"></i> Conversor Legal</div>
@@ -1226,7 +1176,7 @@
                                 </select>
                             </div>
                             <div id="conv-result" class="mt-3 text-[15px] font-extrabold text-mac-dark font-mono">—</div>
-                            <p id="ind-updated" class="text-[10px] text-gray-400 mt-2"></p>
+                            <p id="ind-updated" class="text-[10px] text-gray-600 mt-2"></p>
                         </div>
                     </div>
                 </div>
@@ -1235,13 +1185,13 @@
                 <div id="tool-glosario" class="hidden">
 <div class="assistant-tool-help"><p>Entienda una palabra con un ejemplo.</p><button type="button" data-assistant-topic="glosario">Que el asistente me guíe →</button></div>
                     <div class="relative max-w-md">
-                        <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+                        <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-600 text-xs" aria-hidden="true"></i>
                         <input type="text" id="glos-search" aria-label="Buscar una palabra legal" class="tool-input !pl-10" placeholder="Buscar término: finiquito, RIT, deslinde, CBR..." oninput="renderGlosario()" autocomplete="off">
                     </div>
                     <div id="glos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-5"></div>
                 </div>
 
-                <p class="text-[10.5px] text-gray-400 mt-6 leading-relaxed border-t border-gray-200/60 pt-4">
+                <p class="text-[10.5px] text-gray-600 mt-6 leading-relaxed border-t border-gray-200/60 pt-4">
                     <i class="fas fa-circle-info mr-1"></i> Herramientas de referencia orientativa. El cálculo de días hábiles no descuenta feriados legales y los plazos pueden variar según el procedimiento aplicable a su caso. No sustituyen la asesoría de un abogado. Valores UF/UTM según mindicador.cl.
                 </p>
             </div>
@@ -1375,22 +1325,54 @@
         </div>
     </section>
 
+    <!-- ASISTENTE UNIFICADO AEROLEX (Rastreo + Triaje + Contacto Directo) -->
+    <dialog id="ai-modal" aria-label="Asistente legal AeroLex" class="p-0 bg-transparent w-full max-w-lg m-auto rounded-[2rem] shadow-2xl">
+        <div class="bg-white/95 backdrop-blur-3xl border border-white/50 flex flex-col h-[85vh] max-h-[650px] w-full relative overflow-hidden">
+            <div class="h-16 bg-white border-b border-gray-100 flex items-center justify-between px-4 md:px-6 shrink-0 z-10">
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="relative w-10 h-10 flex items-center justify-center shrink-0">
+                        <div class="assistant-aura"></div>
+                        <div class="assistant-core"></div>
+                        <i class="fas fa-robot relative text-white text-sm" aria-hidden="true"></i>
+                        <div class="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-white rounded-full z-10"></div>
+                    </div>
+                    <div class="min-w-0">
+                        <h2 class="text-sm font-bold text-mac-dark leading-tight flex items-center gap-2">Asistente AeroLex <span id="vip-badge" class="vip-badge hidden"><i class="fas fa-bolt text-[7px]"></i>Prioritario</span></h2>
+                        <p class="text-[10px] text-mac-dark/70 uppercase tracking-widest font-semibold truncate" id="ai-subtitle">Mesa Central Inteligente</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" onclick="goAssistantHome()" aria-label="Volver al menú principal del asistente" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Menú principal"><i class="fas fa-house text-xs" aria-hidden="true"></i></button>
+                    <button type="button" onclick="closeAIChat()" aria-label="Cerrar asistente" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Cerrar"><i class="fas fa-times" aria-hidden="true"></i></button>
+                </div>
+            </div>
+            
+            <div id="ai-chat-log" class="flex-1 p-5 overflow-y-auto flex flex-col gap-4 bg-gray-50/50 hide-scrollbar scroll-smooth"></div>
+            <form id="ai-input-form" class="p-3 bg-white border-t border-gray-100 shrink-0 flex gap-2 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] z-10">
+                <input type="text" id="ai-input" aria-label="Escriba su consulta o código de expediente" class="flex-1 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-[13px] focus:outline-none focus:border-mac-accent focus:ring-1 focus:ring-mac-accent transition" placeholder="Escriba su consulta o código ALX-2026-01..." autocomplete="off">
+                <button type="submit" id="ai-send-btn" aria-label="Enviar consulta" class="w-12 h-12 bg-mac-dark text-white rounded-xl flex items-center justify-center shadow-md hover:bg-black transition-colors disabled:opacity-50" disabled>
+                    <i class="fas fa-paper-plane text-sm" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+    </dialog>
+
     <!-- MODAL 1: CALCULADORA LEGAL AEROLEX (Modo Ventana macOS) -->
     <dialog id="modal-calculadora" class="p-0 bg-transparent w-full max-w-2xl m-auto rounded-[2rem] shadow-2xl backdrop:bg-slate-900/60 backdrop:backdrop-blur-sm">
         <div class="bg-white border border-gray-200/90 flex flex-col max-h-[90vh] w-full rounded-[2rem] overflow-hidden shadow-2xl">
             <!-- Barra Superior Estilo macOS -->
             <div class="h-14 bg-white/80 border-b border-gray-100 flex items-center justify-between px-5 shrink-0 z-10">
                 <div class="flex items-center gap-2">
-                    <button type="button" onclick="cerrarModalCalculadora()" class="w-3.5 h-3.5 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Cerrar ventana"></button>
+                    <button type="button" onclick="cerrarModalCalculadora()" aria-label="Cerrar calculadora" class="w-3.5 h-3.5 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Cerrar ventana"></button>
                     <div class="w-3.5 h-3.5 rounded-full bg-[#FFBD2E] border border-black/10"></div>
                     <div class="w-3.5 h-3.5 rounded-full bg-[#27C93F] border border-black/10"></div>
                 </div>
                 <div class="flex items-center gap-2">
-                    <i class="fas fa-calculator text-blue-600 text-sm"></i>
-                    <h3 class="text-xs font-black text-mac-dark uppercase tracking-widest">Calculadora Legal AeroLex · Puerto Montt</h3>
+                    <i class="fas fa-calculator text-blue-600 text-sm" aria-hidden="true"></i>
+                    <h2 class="text-xs font-black text-mac-dark uppercase tracking-widest">Calculadora Legal AeroLex · Puerto Montt</h2>
                 </div>
-                <button type="button" onclick="cerrarModalCalculadora()" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Cerrar (Esc)">
-                    <i class="fas fa-times text-xs"></i>
+                <button type="button" onclick="cerrarModalCalculadora()" aria-label="Cerrar ventana de calculadora" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Cerrar (Esc)">
+                    <i class="fas fa-times text-xs" aria-hidden="true"></i>
                 </button>
             </div>
 
@@ -1398,8 +1380,8 @@
             <div class="p-5 md:p-7 overflow-y-auto max-h-[calc(90vh-56px)] hide-scrollbar">
                 <div class="flex items-center justify-between gap-3 flex-wrap mb-4">
                     <div>
-                        <h4 class="text-[18px] font-black text-mac-dark leading-tight">Cálculo Jurídico Express</h4>
-                        <p class="text-[12px] text-gray-500">Seleccione la materia y complete los antecedentes</p>
+                        <h3 class="text-[18px] font-black text-mac-dark leading-tight">Cálculo Jurídico Express</h3>
+                        <p class="text-[12px] text-gray-600">Seleccione la materia y complete los antecedentes</p>
                     </div>
                     <span class="alc-chip"><i class="fas fa-shield-halved text-amber-600"></i> Ley chilena vigente</span>
                 </div>
@@ -1435,7 +1417,7 @@
                         <label class="block md:col-span-2"><span class="text-[12px] font-bold text-gray-600">Otros pagos pendientes: sueldos, comisiones, bonos (CLP, opcional)</span><input id="fin-otros" type="number" min="0" step="10000" value="0" class="alc-field mt-1.5"></label>
                     </div>
                     <button type="button" class="alc-cta mt-5" onclick="calcFiniquito()"><i class="fas fa-bolt"></i> Calcular mi estimación ahora</button>
-                    <p class="text-[10.5px] text-gray-400 mt-2.5">Cálculo referencial según Código del Trabajo (arts. 162, 163, 168 y 172). No constituye asesoría jurídica ni garantiza resultados.</p>
+                    <p class="text-[10.5px] text-gray-600 mt-2.5">Cálculo referencial según Código del Trabajo (arts. 162, 163, 168 y 172). No constituye asesoría jurídica ni garantiza resultados.</p>
                     <div id="alc-result-finiquito" class="mt-5"></div>
                 </div>
 
@@ -1449,14 +1431,14 @@
                         <label class="block"><span class="text-[12px] font-bold text-gray-600">¿Hay contrato escrito?</span><select id="arr-contrato" class="alc-field mt-1.5"><option value="si">Sí</option><option value="no">No</option><option value="no_se">No estoy seguro</option></select></label>
                     </div>
                     <button type="button" class="alc-cta mt-5" onclick="calcArriendo()"><i class="fas fa-bolt"></i> Calcular deuda estimada</button>
-                    <p class="text-[10.5px] text-gray-400 mt-2.5">Cálculo referencial según Ley 18.101 y Ley 21.461. La vía y los montos finales dependen del contrato y de los antecedentes.</p>
+                    <p class="text-[10.5px] text-gray-600 mt-2.5">Cálculo referencial según Ley 18.101 y Ley 21.461. La vía y los montos finales dependen del contrato y de los antecedentes.</p>
                     <div id="alc-result-arriendo" class="mt-5"></div>
                 </div>
 
                 <!-- PLAZOS -->
                 <div id="alc-panel-plazos" class="hidden">
                     <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-                        <h4 class="text-[16px] font-black text-mac-dark mb-2 flex items-center gap-2"><i class="fas fa-hourglass-half text-amber-500"></i> ¿Su plazo está por vencer?</h4>
+                        <h3 class="text-[16px] font-black text-mac-dark mb-2 flex items-center gap-2"><i class="fas fa-hourglass-half text-amber-500"></i> ¿Su plazo está por vencer?</h3>
                         <p class="text-[13.5px] text-gray-600 leading-relaxed mb-4">El asistente de plazos le explica en palabras simples qué puede hacer según lo que le ocurrió, con la fecha límite y los días que le quedan.</p>
                         <button type="button" class="alc-cta" onclick="irAAsistentePlazos(); cerrarModalCalculadora();"><i class="fas fa-arrow-down"></i> Abrir el asistente de plazos</button>
                     </div>
@@ -1471,16 +1453,16 @@
             <!-- Barra Superior Estilo macOS -->
             <div class="h-14 bg-white/80 border-b border-gray-100 flex items-center justify-between px-5 shrink-0 z-10">
                 <div class="flex items-center gap-2">
-                    <button type="button" onclick="cerrarModalMiCausa()" class="w-3.5 h-3.5 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Cerrar ventana"></button>
+                    <button type="button" onclick="cerrarModalMiCausa()" aria-label="Cerrar portal de clientes" class="w-3.5 h-3.5 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Cerrar ventana"></button>
                     <div class="w-3.5 h-3.5 rounded-full bg-[#FFBD2E] border border-black/10"></div>
                     <div class="w-3.5 h-3.5 rounded-full bg-[#27C93F] border border-black/10"></div>
                 </div>
                 <div class="flex items-center gap-2">
-                    <i class="fas fa-satellite-dish text-emerald-600 text-sm"></i>
-                    <h3 class="text-xs font-black text-mac-dark uppercase tracking-widest">Portal Clientes · Seguimiento de Causa</h3>
+                    <i class="fas fa-satellite-dish text-emerald-700 text-sm" aria-hidden="true"></i>
+                    <h2 class="text-xs font-black text-mac-dark uppercase tracking-widest">Portal Clientes · Seguimiento de Causa</h2>
                 </div>
-                <button type="button" onclick="cerrarModalMiCausa()" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Cerrar (Esc)">
-                    <i class="fas fa-times text-xs"></i>
+                <button type="button" onclick="cerrarModalMiCausa()" aria-label="Cerrar ventana de portal clientes" class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 hover:text-mac-dark transition" title="Cerrar (Esc)">
+                    <i class="fas fa-times text-xs" aria-hidden="true"></i>
                 </button>
             </div>
 
@@ -1490,9 +1472,9 @@
                 <div id="mc-view-login">
                     <div class="text-center mb-6">
                         <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 mx-auto flex items-center justify-center text-2xl mb-3 shadow-inner">
-                            <i class="fas fa-shield-halved"></i>
+                            <i class="fas fa-shield-halved" aria-hidden="true"></i>
                         </div>
-                        <h4 class="text-[20px] font-black text-mac-dark leading-tight">Consulte el Avance de su Causa</h4>
+                        <h3 class="text-[20px] font-black text-mac-dark leading-tight">Consulte el Avance de su Causa</h3>
                         <p class="text-[13px] text-gray-500 mt-1.5 max-w-sm mx-auto leading-relaxed">
                             Ingrese el código de su expediente y el PIN confidencial de 4 dígitos entregado por su abogado:
                         </p>
@@ -1527,8 +1509,8 @@
                         <p class="text-[12px] text-gray-500">
                             ¿Desea probar el visor? <button type="button" onclick="probarCasoDemo()" class="text-blue-600 font-bold hover:underline">Cargar expediente de prueba ALX-2026-01</button>
                         </p>
-                        <p class="text-[11.5px] text-gray-400 mt-2">
-                            Si no tiene su código o no recuerda su PIN, coordine directamente con su abogado por <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20mi%20c%C3%B3digo%20y%20PIN%20de%20expediente%20AeroLex." target="_blank" rel="noopener" class="text-emerald-600 font-bold hover:underline">WhatsApp</a>.
+                        <p class="text-[11.5px] text-gray-600 mt-2">
+                            Si no tiene su código o no recuerda su PIN, coordine directamente con su abogado por <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20mi%20c%C3%B3digo%20y%20PIN%20de%20expediente%20AeroLex." target="_blank" rel="noopener" class="text-emerald-700 font-bold hover:underline">WhatsApp</a>.
                         </p>
                     </div>
                 </div>
@@ -1539,8 +1521,8 @@
                     <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 mb-4">
                         <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
                             <div>
-                                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Expediente Oficial</span>
-                                <h4 id="mc-display-code" class="text-xl font-black text-mac-dark tracking-tight">ALX-2026-01</h4>
+                                <span class="text-[10px] font-bold text-gray-600 uppercase tracking-wider">Expediente Oficial</span>
+                                <h3 id="mc-display-code" class="text-xl font-black text-mac-dark tracking-tight">ALX-2026-01</h3>
                             </div>
                             <span id="mc-display-status" class="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-emerald-100 text-emerald-800 border border-emerald-200">
                                 En Tramitación
@@ -1573,9 +1555,9 @@
 
                     <!-- LÍNEA DE TIEMPO DE HITOS -->
                     <div class="mb-4">
-                        <h5 class="text-[12px] font-black text-gray-500 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-                            <i class="fas fa-timeline text-gray-400"></i> Hitos y Etapas Procesales
-                        </h5>
+                        <h4 class="text-[12px] font-black text-gray-600 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
+                            <i class="fas fa-timeline text-gray-600" aria-hidden="true"></i> Hitos y Etapas Procesales
+                        </h4>
                         <div id="mc-display-timeline" class="space-y-2">
                             <!-- Inyectado dinámicamente -->
                         </div>
@@ -1591,7 +1573,7 @@
 
                     <!-- ACCIONES: WHATSAPP, ACTUALIZAR, CAMBIAR EXPEDIENTE -->
                     <div class="flex flex-col sm:flex-row gap-2.5 pt-3 border-t border-gray-100">
-                        <a id="mc-whatsapp-action" href="https://wa.me/56950129843" target="_blank" rel="noopener" class="flex-1 rounded-2xl bg-[#25D366] text-white font-black py-3 px-4 flex items-center justify-center gap-2 hover:bg-[#1fa855] transition text-[13px] shadow-sm">
+                        <a id="mc-whatsapp-action" href="https://wa.me/56950129843" target="_blank" rel="noopener" class="flex-1 rounded-2xl bg-[#25D366] text-[#052e16] font-black py-3 px-4 flex items-center justify-center gap-2 hover:bg-[#1fc45d] transition text-[13px] shadow-sm">
                             <i class="fab fa-whatsapp text-lg"></i> Consultar a mi abogado sobre este avance
                         </a>
                         <button type="button" onclick="mostrarLoginMiCausa()" class="px-4 py-3 rounded-2xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-[12.5px] transition flex items-center justify-center gap-1.5">
@@ -1617,9 +1599,9 @@
                 <!-- Izquierda: Traffic lights Mac + Icono + Título -->
                 <div class="flex items-center gap-2 sm:gap-3">
                     <div class="flex gap-1.5 shrink-0" onclick="event.stopPropagation()">
-                        <button type="button" onclick="minimizeWindow('servicios')" class="w-3 h-3 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
-                        <button type="button" onclick="minimizeWindow('servicios')" class="w-3 h-3 rounded-full bg-[#FFBD2E] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
-                        <button type="button" onclick="maximizeWindow('servicios')" class="w-3 h-3 rounded-full bg-[#27C93F] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Maximizar"></button>
+                        <button type="button" onclick="minimizeWindow('servicios')" aria-label="Minimizar directorio de servicios" class="w-3 h-3 rounded-full bg-[#FF5F56] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
+                        <button type="button" onclick="minimizeWindow('servicios')" aria-label="Contraer directorio de servicios" class="w-3 h-3 rounded-full bg-[#FFBD2E] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Minimizar"></button>
+                        <button type="button" onclick="maximizeWindow('servicios')" aria-label="Maximizar directorio de servicios" class="w-3 h-3 rounded-full bg-[#27C93F] border border-black/10 hover:opacity-80 transition cursor-pointer" title="Maximizar"></button>
                     </div>
                     <div class="h-4 w-px bg-slate-300 hidden sm:block"></div>
                     <div class="flex items-center gap-2">
@@ -1694,7 +1676,7 @@
                         </button>
                         
                         <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-5 shadow-sm border border-gray-100"><i id="content-icon" class="fas fa-gavel text-2xl text-mac-dark"></i></div>
-                        <h2 id="content-title" class="text-3xl font-extrabold text-mac-dark tracking-tight"></h2>
+                        <h2 id="content-title" class="text-3xl font-extrabold text-mac-dark tracking-tight">Especialidades jurídicas y peritajes</h2>
                         <p id="content-desc" class="text-mac-dark/60 mt-2 text-sm max-w-2xl leading-relaxed"></p>
                     </div>
                     <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-10">
@@ -1838,7 +1820,7 @@
                         <article class="service-widget p-5 flex flex-col justify-between border border-emerald-300/80 hover:border-emerald-500 transition shadow-sm rounded-2xl bg-emerald-50/50 backdrop-blur-sm cursor-pointer group" onclick="window.location.href='https://wa.me/56950129843'">
                             <div>
                                 <div class="flex items-center justify-between gap-2 mb-3">
-                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#25D366] text-white font-bold text-[11px] shadow-sm">
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#25D366] text-[#052e16] font-bold text-[11px] shadow-sm">
                                         <i class="fab fa-whatsapp"></i> Turno Activo
                                     </span>
                                     <span class="relative flex w-2 h-2">
@@ -2105,7 +2087,7 @@
                             <div>
                                 <h3 class="text-lg md:text-xl font-extrabold text-mac-dark leading-tight">Víctor Garrido Chávez</h3>
                                 <p class="text-blue-600 font-bold text-[13px] mt-0.5">Abogado Socio Titulado</p>
-                                <p class="text-gray-400 text-[11.5px] font-medium flex items-center gap-1 mt-1">
+                                <p class="text-gray-600 text-[11.5px] font-medium flex items-center gap-1 mt-1">
                                     <i class="fas fa-scale-balanced text-mac-accent"></i> Habilitado por la Excma. Corte Suprema
                                 </p>
                             </div>
@@ -2389,16 +2371,16 @@
                 
                 <!-- Logo y Datos de Contacto NAP -->
                 <div class="text-center sm:text-left flex flex-col items-center sm:items-start">
-                    <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" decoding="async" class="h-11 sm:h-12 w-auto object-contain drop-shadow-sm mb-3">
+                    <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" decoding="async" class="h-11 sm:h-12 w-auto object-contain drop-shadow-sm mb-3">
                     <div class="flex items-center justify-center sm:justify-start gap-2 text-mac-dark font-bold text-[15px] mb-1">
                         <div class="w-7 h-7 rounded-full bg-mac-accent/10 flex items-center justify-center text-mac-accent"><i class="fas fa-building text-xs"></i></div>
                         Oficinas Centrales Puerto Montt
                     </div>
-                    <address class="not-italic text-mac-dark/70 text-[13.5px] font-medium leading-relaxed">
+                    <address class="not-italic text-mac-dark/80 text-[13.5px] font-medium leading-relaxed">
                         Benavente 405, Oficina 305<br>
-                        <span class="text-mac-dark/50 text-[12.5px]">Puerto Montt, Región de Los Lagos, Chile · CP 5480000</span>
+                        <span class="text-mac-dark/75 text-[12.5px]">Puerto Montt, Región de Los Lagos, Chile · CP 5480000</span>
                     </address>
-                    <div class="flex flex-wrap items-center gap-3 mt-2 text-[12px] text-gray-500 font-medium">
+                    <div class="flex flex-wrap items-center gap-3 mt-2 text-[12px] text-gray-600 font-medium">
                         <span class="inline-flex items-center gap-1 text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60 font-semibold"><i class="fas fa-clock text-[10px]"></i> Lun a Vie 09:00 - 18:00</span>
                         <span class="inline-flex items-center gap-1"><i class="fas fa-phone text-mac-accent text-[10px]"></i> Atención Presencial & Online</span>
                     </div>
@@ -2431,7 +2413,7 @@
             <!-- Derecha: Redes y Firma -->
             <div class="flex flex-col items-center lg:items-end gap-5 w-full lg:w-auto">
                 <!-- Botón WhatsApp Rápido -->
-                <button type="button" onclick="window.location.href='https://wa.me/56950129843'" class="inline-flex items-center gap-2 bg-[#25D366] text-white text-[13px] font-bold px-5 py-2.5 rounded-xl shadow-md hover:bg-[#1fa855] transition transform hover:-translate-y-0.5">
+                <button type="button" onclick="window.location.href='https://wa.me/56950129843'" class="inline-flex items-center gap-2 bg-[#25D366] text-[#052e16] text-[13px] font-bold px-5 py-2.5 rounded-xl shadow-md hover:bg-[#1fc45d] transition transform hover:-translate-y-0.5">
                     <i class="fab fa-whatsapp text-base"></i> Contactar Abogado de Turno
                 </button>
 
@@ -2454,9 +2436,9 @@
                 </div>
                 <!-- Crédito y Copyright -->
                 <div class="text-center lg:text-right">
-                    <p class="text-[11px] text-gray-400">&copy; 2026 AeroLex. Todos los derechos reservados.</p>
+                    <p class="text-[11px] text-gray-600">&copy; 2026 AeroLex. Todos los derechos reservados.</p>
                     <div class="bg-mac-dark/5 px-4 py-2 rounded-full border border-mac-dark/5 shadow-sm inline-block mt-1">
-                        <span class="text-[10px] font-bold text-mac-dark/50 uppercase tracking-[0.2em] flex items-center gap-2">
+                        <span class="text-[10px] font-bold text-mac-dark/75 uppercase tracking-[0.2em] flex items-center gap-2">
                             Design by <span class="text-mac-dark/90 tracking-[0.25em]">Deus Vult</span>
                         </span>
                     </div>
@@ -2465,7 +2447,5 @@
 
         </div>
     </footer>
-
-    <script src="https://chatbot-ad-mocha.vercel.app/vibe-copilot.js" data-chatbot-id="aerolex" defer></script>
 </body>
 </html>

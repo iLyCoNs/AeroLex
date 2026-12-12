@@ -59,7 +59,7 @@
 .urgent-access .urgent-option .urgent-desc {
   display: block;
   font-size: 12px;
-  color: #94a3b8;
+  color: #cbd5e1;
   margin-top: 4px;
   line-height: 1.4;
 }
@@ -205,7 +205,7 @@
 }
 .assistant-connection-head strong {
   font-size: 14px;
-  color: #64748b;
+  color: #475569;
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
@@ -255,7 +255,7 @@
 }
 .assistant-connection-actions a {
   background: #25d366;
-  color: white;
+  color: #052e16;
 }
 .assistant-connection-actions [hidden] {
   display: none !important;

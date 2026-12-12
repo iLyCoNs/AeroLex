@@ -1,3 +1,20 @@
+@import "./inter-local.css";
+@import "./fa-subset.css";
+@import "../home-refinement.css";
+@import "../assistant-tools.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html, body {
+  font-family: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* CLS prevention for JS-populated grids above/near fold */
+#event-grid { min-height: 480px; }
+#sidebar-nav-legal { min-height: 290px; }
+#sidebar-nav-tech { min-height: 110px; }
+
+/* Alias fallback for any legacy icon names */
+.fa-shield-check::before { content: "\f3ed"; }
+.fa-file-magnifying-glass::before { content: "\f002"; }

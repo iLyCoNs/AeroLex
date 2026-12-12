@@ -48,16 +48,36 @@
       document.getElementById('vibe-drawer');
   }
 
+  let vibeInjected = false;
+  function ensureVibe() {
+    if (vibeInjected || document.querySelector('script[src*="vibe-copilot.js"]')) return;
+    vibeInjected = true;
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://chatbot-ad-mocha.vercel.app/vibe-copilot.css';
+    document.head.appendChild(css);
+    const sc = document.createElement('script');
+    sc.src = 'https://chatbot-ad-mocha.vercel.app/vibe-copilot.js';
+    sc.dataset.chatbotId = 'aerolex';
+    sc.defer = true;
+    document.body.appendChild(sc);
+  }
+  ['pointerdown', 'keydown', 'scroll'].forEach(ev => {
+    window.addEventListener(ev, ensureVibe, { once: true, passive: true });
+  });
+  window.addEventListener('load', () => setTimeout(ensureVibe, 4500), { once: true });
+
   const dialog = document.createElement('dialog');
   dialog.id = 'assistant-connection';
   dialog.setAttribute('aria-labelledby', 'assistant-connection-title');
-  dialog.innerHTML = '<div class="assistant-connection-head"><strong>Asistente AeroLex</strong><button type="button" data-close aria-label="Cerrar ayuda">Cerrar</button></div><h2 id="assistant-connection-title"></h2><p data-help></p><p data-status role="status" aria-live="polite"></p><div class="assistant-connection-actions"><button type="button" data-retry>Volver a conectar</button><a href="https://wa.me/56950129843" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>';
+  dialog.innerHTML = '<div class="assistant-connection-head"><strong>Asistente AeroLex</strong><button type="button" data-close aria-label="Cerrar ayuda">Cerrar</button></div><h2 id="assistant-connection-title">Asistente AeroLex</h2><p data-help></p><p data-status role="status" aria-live="polite"></p><div class="assistant-connection-actions"><button type="button" data-retry>Volver a conectar</button><a href="https://wa.me/56950129843" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>';
   document.body.appendChild(dialog);
   dialog.querySelector('[data-close]').onclick = () => dialog.close();
   let retryTopic = 'consulta';
   dialog.querySelector('[data-retry]').onclick = () => { dialog.close(); window.AeroLexHelp.open(retryTopic); };
 
   async function open(topic) {
+    ensureVibe();
     if (pending) return;
     const context = contexts.get(topic) || topics[topic] || topics.consulta;
     retryTopic = topic;

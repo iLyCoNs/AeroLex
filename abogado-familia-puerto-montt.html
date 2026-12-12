@@ -33,15 +33,8 @@
     <meta name="twitter:title" content="Abogado de Familia en Puerto Montt | AeroLex">
     <meta name="twitter:description" content="Divorcios, alimentos, cuidado personal y compensación económica. Atención en Puerto Montt y Región de Los Lagos.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -106,14 +99,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -122,7 +115,7 @@
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
             <a href="/#contacto" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Contacto</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Consultar ahora
         </a>
     </div>
@@ -147,7 +140,7 @@
             <strong>Respuesta directa:</strong> Ante el Juzgado de Familia de Puerto Montt tramitamos divorcios de mutuo acuerdo (1 año de cese), unilaterales (3 años), fijación o apremios de pensión alimenticia (incluyendo retenciones por <strong>Ley 21.484 de Pago Efectivo</strong>), cuidado personal compartido (art. 225 CC), compensación económica (arts. 61-66 Ley 19.947) y medidas cautelares urgentes por violencia intrafamiliar.
         </div>
         <div class="flex flex-wrap gap-3 mt-6">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 text-[14px]">
+            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14px]">
                 <i class="fab fa-whatsapp text-base"></i> Consulta confidencial por WhatsApp
             </a>
             <a href="/#soy-cliente" class="bg-white border border-gray-200 text-mac-dark font-bold px-5 py-3 rounded-xl shadow-sm hover:shadow-md hover:border-mac-dark/40 transition flex items-center gap-2 text-[14px]">
@@ -255,27 +248,27 @@
     <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">Preguntas frecuentes de derecho de familia</h2>
     <div class="space-y-3 max-w-4xl">
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto demora un divorcio en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto demora un divorcio en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Un divorcio de mutuo acuerdo con acuerdo completo y suficientemente específico suele resolverse en algunos meses, según la agenda del tribunal. El divorcio unilateral requiere acreditar al menos tres años de cese de convivencia (o un año con incumplimiento grave) y puede tardar más si existe desacuerdo sobre alimentos, cuidado personal o compensación económica.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo solicito la pensión de alimentos?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo solicito la pensión de alimentos?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Se presenta una demanda ante el Juzgado de Familia (Ley 14.908). El tribunal puede fijar alimentos provisorios desde el inicio y ordenar la retención de la pensión por el empleador. La mediación previa es obligatoria en la mayoría de los casos. Si ya existe una resolución incumplida, puede solicitarse el cobro con apremios e incluso arresto nocturno.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es el cuidado personal compartido?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es el cuidado personal compartido?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Si los padres viven separados, pueden acordar el cuidado personal compartido cumpliendo las formalidades del artículo 225 del Código Civil. No debe confundirse con la corresponsabilidad parental. Si existe desacuerdo, se debe revisar la situación y las alternativas judiciales conforme al interés superior del hijo.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la compensación económica y cuándo se pide?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la compensación económica y cuándo se pide?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Es la suma que puede solicitar el cónyuge que se dedicó al hogar o al cuidado de los hijos y que, por ello, sufrió un menoscabo económico (art. 61 de la Ley 19.947). Debe solicitarse oportunamente dentro del proceso de divorcio o nulidad: en la demanda, en un escrito complementario o en la reconvención, conforme al artículo 64 de la Ley 19.947. No se presume: hay que acreditar la dedicación y el perjuicio con prueba.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué hacer en un caso de violencia intrafamiliar?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué hacer en un caso de violencia intrafamiliar?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Puede denunciar en Carabineros, PDI, Fiscalía o directamente en el Juzgado de Familia. La Ley 20.066 permite medidas cautelares urgentes como prohibición de acercamiento o de porte de armas. Es prioritario proteger a la víctima y resguardar la prueba (mensajes, certificados médicos, testigos).</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cuesta un abogado de familia en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cuesta un abogado de familia en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Tras la primera reunión entregamos un presupuesto formal por escrito, con etapas claras y facilidades de pago. El valor depende de si el caso es de mutuo acuerdo o contencioso y de si requiere medidas cautelares o juicios asociados (alimentos, cuidado personal, compensación económica).</p>
         </details>
     </div>
@@ -286,7 +279,7 @@
         <h2 class="text-2xl md:text-3xl font-black tracking-tight mb-3">Resuelva su causa de familia con respaldo profesional</h2>
         <p class="text-white/70 text-[14.5px] max-w-2xl mx-auto mb-6">Agende una consulta confidencial con un abogado de familia del estudio. Le explicaremos las opciones, los tiempos y los costos antes de decidir.</p>
         <div class="flex flex-wrap justify-center gap-3">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20quiero%20una%20consulta%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fa855] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Agendar consulta</a>
+            <a href="https://wa.me/56950129843?text=Hola%2C%20quiero%20una%20consulta%20de%20familia%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Agendar consulta</a>
             <a href="/#contacto" class="bg-white/10 border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl hover:bg-white/20 transition flex items-center gap-2 text-[14.5px]"><i class="fas fa-location-dot"></i> Ver oficina en Puerto Montt</a>
         </div>
     </div>
@@ -343,7 +336,7 @@
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
         <div>
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3">
             <p class="text-mac-dark/70 leading-relaxed">Estudio jurídico y LegalTech en Puerto Montt, Región de Los Lagos. Asesoría laboral, civil, inmobiliaria, de familia, sucesoria y peritajes con drones.</p>
             <address class="not-italic text-mac-dark/60 mt-3 leading-relaxed">Benavente 405, Oficina 305<br>Puerto Montt, Chile · CP 5480000<br>Lun a Vie 09:00 - 18:00</address>
         </div>
@@ -368,7 +361,7 @@
             </ul>
         </div>
     </div>
-    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-400">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
+    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-600">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
 </footer>
 
 </body>

@@ -31,15 +31,8 @@
     <meta name="twitter:title" content="¿Tengo una Demanda en Puerto Montt? Guía PJUD + Semáforo Embargo">
     <meta name="twitter:description" content="Revise sus causas en Oficina Judicial Virtual y verifique si corresponde oposición (4/8 días), tercería o prescripción.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -95,14 +88,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -110,7 +103,7 @@
             <a href="/#servicios" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Servicios</a>
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20revis%C3%A9%20el%20PJUD%20y%20aparece%20una%20demanda%20en%20mi%20contra%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20revis%C3%A9%20el%20PJUD%20y%20aparece%20una%20demanda%20en%20mi%20contra%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Revisar mi causa hoy
         </a>
     </div>
@@ -213,7 +206,7 @@
 
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
-        <div><img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3"><address class="not-italic text-mac-dark/60 mt-3">Benavente 405, Oficina 305 · Puerto Montt</address></div>
+        <div><img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3"><address class="not-italic text-mac-dark/60 mt-3">Benavente 405, Oficina 305 · Puerto Montt</address></div>
         <div><h2 class="font-extrabold text-mac-dark mb-3 text-[14px]">Guías por materia</h2><ul class="space-y-2 text-mac-dark/70"><li><a href="/como-saber-si-tengo-demanda-puerto-montt" aria-current="page">¿Tengo demanda en PJUD?</a></li><li><a href="/abogado-deudas-embargos-puerto-montt">Deudas, embargos y tercerías</a></li><li><a href="/abogado-arriendos-puerto-montt">Arriendos (Ley 21.461)</a></li><li><a href="/abogado-laboral-puerto-montt">Abogado laboral</a></li><li><a href="/reserva-derechos-finiquito-puerto-montt">Reserva de derechos y AFC</a></li></ul></div>
         <div><h2 class="font-extrabold text-mac-dark mb-3 text-[14px]">Contacto</h2><ul class="space-y-2 text-mac-dark/70"><li><a href="https://wa.me/56950129843" target="_blank" rel="noopener"><i class="fab fa-whatsapp text-green-600 mr-2"></i>+56 9 5012 9843</a></li><li><a href="https://maps.app.goo.gl/daPMrkgsyKduuDuS8" target="_blank" rel="noopener"><i class="fas fa-location-dot mr-2"></i>Benavente 405, Of. 305, Puerto Montt</a></li></ul></div>
     </div>
@@ -254,7 +247,7 @@
         document.getElementById('sem-out').innerHTML =
             `<span class="inline-flex px-3 py-1 rounded-full text-[11px] font-black border ${badgeClass} mb-3">${badgeTxt}</span>` +
             `<ul class="space-y-2 text-[13px] text-mac-dark/80 mb-4">${steps.map(s => `<li class="flex items-start gap-2"><i class="fas fa-arrow-right text-red-600 mt-1 text-xs"></i><span>${s}</span></li>`).join('')}</ul>` +
-            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="w-full bg-[#25D366] hover:bg-[#1fa855] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Revisar ROL / Causa con abogado</a>`;
+            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="w-full bg-[#25D366] hover:bg-[#1fc45d] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Revisar ROL / Causa con abogado</a>`;
     }
     ['sem-titulo', 'sem-mora', 'sem-noti', 'sem-casa-tercero'].forEach(id => {
         const el = document.getElementById(id);

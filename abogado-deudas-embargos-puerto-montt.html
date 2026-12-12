@@ -33,15 +33,8 @@
     <meta name="twitter:title" content="Abogado de Deudas y Embargos en Puerto Montt | AeroLex">
     <meta name="twitter:description" content="Juicios ejecutivos, tercerías de posesión y prescripción de deudas. Atención urgente en Puerto Montt.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -106,14 +99,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -122,7 +115,7 @@
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
             <a href="/#contacto" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Contacto</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20me%20lleg%C3%B3%20una%20demanda%20de%20cobranza%20o%20un%20embargo" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20me%20lleg%C3%B3%20una%20demanda%20de%20cobranza%20o%20un%20embargo" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Urgencia
         </a>
     </div>
@@ -147,7 +140,7 @@
             <strong>Respuesta directa:</strong> Si un receptor judicial le notifica una demanda de cobranza en Puerto Montt, dispone de solo <strong>4 u 8 días hábiles</strong> (art. 459 CPC) para oponer excepciones como prescripción (1 año pagaré / 3 años acción ejecutiva) o nulidad. Si embargaron bienes de familiares o terceros, corresponde presentar de inmediato una <strong>tercería de posesión</strong> (art. 518 CPC).
         </div>
         <div class="flex flex-wrap gap-3 mt-6">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20me%20notificaron%20una%20demanda%20de%20cobranza%20y%20necesito%20ayuda%20urgente" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 text-[14px]">
+            <a href="https://wa.me/56950129843?text=Hola%2C%20me%20notificaron%20una%20demanda%20de%20cobranza%20y%20necesito%20ayuda%20urgente" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14px]">
                 <i class="fab fa-whatsapp text-base"></i> Consulta urgente por WhatsApp
             </a>
             <a href="/#soy-cliente" class="bg-white border border-gray-200 text-mac-dark font-bold px-5 py-3 rounded-xl shadow-sm hover:shadow-md hover:border-mac-dark/40 transition flex items-center gap-2 text-[14px]">
@@ -239,27 +232,27 @@
     <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">Preguntas frecuentes sobre deudas y embargos</h2>
     <div class="space-y-3 max-w-4xl">
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué hago si me notifican una demanda ejecutiva?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué hago si me notifican una demanda ejecutiva?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">No ignore la notificación: el plazo para oponer excepciones es de 4 días hábiles si la notificación es en la misma comuna del juicio, o de 8 días hábiles si es fuera de ella (art. 459 del Código de Procedimiento Civil). En ese plazo se alega la prescripción, la falta de requisitos del título, el pago, la nulidad de la obligación y otras excepciones. Vencido el plazo, el embargo y el remate avanzan.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la tercería de posesión y cuándo procede?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la tercería de posesión y cuándo procede?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Es la acción que protege al tercero dueño de bienes embargados por deudas ajenas, y también al cónyuge no deudor respecto de sus bienes propios o del patrimonio familiar. Se presenta ante el mismo tribunal (arts. 518 y siguientes del Código de Procedimiento Civil) y permite suspender el remate de los bienes.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuándo prescribe una deuda en Chile?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuándo prescribe una deuda en Chile?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">La regla general del art. 2515 del Código Civil es de 3 años para la acción ejecutiva y 5 años para la acción ordinaria, contados desde que la obligación se hizo exigible. Existen plazos especiales para pagarés, letras y otros títulos. La demanda notificada interrumpe la prescripción, por lo que el análisis debe hacerse con los documentos a la vista.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Me pueden embargar el sueldo o la casa?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Me pueden embargar el sueldo o la casa?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Las remuneraciones son inembargables con excepciones legales acotadas (por ejemplo, deudas por pensiones de alimentos). Respecto de la casa, el inmueble puede quedar afectado cuando está constituido como bien familiar; además existen bienes inembargables del hogar. Cada caso debe evaluarse según el tipo de deuda, el régimen de bienes y la composición del hogar.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo salgo de Dicom o de los registros comerciales?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo salgo de Dicom o de los registros comerciales?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Si la deuda prescribió o fue pagada, corresponde solicitar la eliminación del registro con respaldo documental y, si existe negativa, presentar el reclamo ante el SERNAC o la justicia. Si la deuda es válida, puede negociarse una repactación con el acreedor para detener intereses y regularizar la situación.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cobra un abogado para frenar un embargo?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cobra un abogado para frenar un embargo?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Evaluamos el expediente y entregamos un presupuesto por escrito según la urgencia y la complejidad. En muchos casos, la sola oposición de excepciones o la tercería detienen el remate y abren espacio para una negociación razonable de la deuda.</p>
         </details>
     </div>
@@ -270,7 +263,7 @@
         <h2 class="text-2xl md:text-3xl font-black tracking-tight mb-3">No espere el embargo para actuar</h2>
         <p class="text-white/70 text-[14.5px] max-w-2xl mx-auto mb-6">Envíenos los datos de la causa hoy mismo (tribunal, RIT, fecha de notificación) y le diremos con claridad qué se puede hacer.</p>
         <div class="flex flex-wrap justify-center gap-3">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20tengo%20una%20causa%20ejecutiva%20y%20quiero%20revisar%20mis%20opciones" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fa855] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Enviar mi caso por WhatsApp</a>
+            <a href="https://wa.me/56950129843?text=Hola%2C%20tengo%20una%20causa%20ejecutiva%20y%20quiero%20revisar%20mis%20opciones" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Enviar mi caso por WhatsApp</a>
             <a href="/#servicios" class="bg-white/10 border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl hover:bg-white/20 transition flex items-center gap-2 text-[14.5px]"><i class="fas fa-scale-balanced"></i> Ver todos los servicios</a>
         </div>
     </div>
@@ -326,7 +319,7 @@
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
         <div>
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3">
             <p class="text-mac-dark/70 leading-relaxed">Estudio jurídico y LegalTech en Puerto Montt, Región de Los Lagos. Asesoría laboral, civil, inmobiliaria, de familia, sucesoria y peritajes con drones.</p>
             <address class="not-italic text-mac-dark/60 mt-3 leading-relaxed">Benavente 405, Oficina 305<br>Puerto Montt, Chile · CP 5480000<br>Lun a Vie 09:00 - 18:00</address>
         </div>
@@ -351,7 +344,7 @@
             </ul>
         </div>
     </div>
-    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-400">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
+    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-600">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
 </footer>
 
 </body>

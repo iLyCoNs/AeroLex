@@ -33,15 +33,8 @@
     <meta name="twitter:title" content="Abogado Laboral en Puerto Montt | AeroLex">
     <meta name="twitter:description" content="Despidos injustificados, tutela laboral, autodespido y finiquitos impagos. Atención en Puerto Montt y Región de Los Lagos.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -117,14 +110,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -133,7 +126,7 @@
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
             <a href="/#contacto" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Contacto</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20laboral%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20laboral%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Consultar ahora
         </a>
     </div>
@@ -158,7 +151,7 @@
             <strong>Respuesta directa:</strong> Todo trabajador despedido en Puerto Montt dispone de un plazo fatal de <strong>60 días hábiles judiciales</strong> (ampliables a 90 días hábiles si reclama en la Inspección Provincial del Trabajo de Llanquihue) para demandar por despido injustificado, recargos del <strong>30%, 50% u 80%</strong> (art. 168), Ley Bustos o tutela por <strong>Ley Karin (21.643)</strong>. Habitualmente patrocinamos bajo cuota litis (honorarios contra resultado).
         </div>
         <div class="flex flex-wrap gap-3 mt-6">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20laboral%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 text-[14px]">
+            <a href="https://wa.me/56950129843?text=Hola%2C%20necesito%20un%20abogado%20laboral%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14px]">
                 <i class="fab fa-whatsapp text-base"></i> Hablar con un abogado laboral
             </a>
             <a href="/#soy-cliente" class="bg-white border border-gray-200 text-mac-dark font-bold px-5 py-3 rounded-xl shadow-sm hover:shadow-md hover:border-mac-dark/40 transition flex items-center gap-2 text-[14px]">
@@ -392,31 +385,31 @@
     <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">Preguntas frecuentes de derecho laboral</h2>
     <div class="space-y-3 max-w-4xl">
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto tiempo tengo para demandar por despido injustificado?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto tiempo tengo para demandar por despido injustificado?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">El plazo general es de 60 días hábiles desde la separación (art. 168 del Código del Trabajo). Si reclama ante la Inspección del Trabajo, el plazo se suspende y puede extenderse hasta 90 días hábiles como máximo. Es un plazo fatal: si vence, se pierde la indemnización y los recargos. Podemos revisar su fecha límite en la primera consulta.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué puedo hacer si no me pagaron el finiquito?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué puedo hacer si no me pagaron el finiquito?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">El finiquito y otras prestaciones adeudadas pueden cobrarse en juicio ejecutivo laboral, con medidas como el embargo de bienes del empleador. Si además no se pagaron cotizaciones previsionales, puede solicitarse la nulidad del despido (art. 162) y el pago de las remuneraciones del período.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es el autodespido y cuándo procede?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es el autodespido y cuándo procede?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Es la figura del art. 171 del Código del Trabajo. Cuando el empleador incurre en incumplimientos graves —sueldos o cotizaciones impagas, acoso, modificación unilateral de condiciones— el trabajador puede poner término al contrato y demandar como si se tratara de un despido injustificado. El plazo también es de 60 días hábiles y la carta de autodespido debe redactarse con cuidado.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la tutela laboral y cuándo procede?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué es la tutela laboral y cuándo procede?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">La tutela laboral protege derechos fundamentales del trabajador (arts. 485 y siguientes del Código del Trabajo): integridad física y psíquica, honra, intimidad, libertad de expresión, no discriminación y represalias por denuncias. Permite indemnizaciones adicionales, medidas de reparación y, en ciertos casos, el reintegro. Se tramita con reglas procesales especiales y prueba indiciaria.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Puedo demandar si ya firmé mi finiquito?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Puedo demandar si ya firmé mi finiquito?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">En varios casos sí. El finiquito puede impugnarse si se firmó con vicios del consentimiento, sin ratificación ante ministro de fe o si el trabajador se reservó derechos expresamente (por ejemplo, sueldos o feriado pendiente). Antes de darse por pagado, conviene que un abogado revise el documento y los pagos efectivos.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cobra un abogado laboral en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cuánto cobra un abogado laboral en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">En materias laborales trabajamos habitualmente con cuota litis: un porcentaje pactado por escrito de lo que se recupere al ganar el juicio, de modo que usted no paga honorarios por adelantado. La primera reunión permite evaluar la viabilidad, el plazo y las alternativas antes de decidir.</p>
         </details>
         <details class="glass rounded-2xl p-5 shadow-sm group">
-            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo opera la Ley Karin (Ley 21.643) contra el acoso laboral en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary>
+            <summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Cómo opera la Ley Karin (Ley 21.643) contra el acoso laboral en Puerto Montt?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary>
             <p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">La Ley Karin (Ley 21.643) establece obligaciones inmediatas para empleadores frente a situaciones de acoso laboral, acoso sexual y violencia en el trabajo. En AeroLex patrocinamos a trabajadores afectados ante la Inspección Provincial del Trabajo de Llanquihue (calle Urmeneta) y el Juzgado de Letras del Trabajo de Puerto Montt mediante procedimientos de tutela laboral para exigir medidas cautelares de resguardo, cese inmediato de hostigamientos e indemnizaciones legales.</p>
         </details>
     </div>
@@ -427,7 +420,7 @@
         <h2 class="text-2xl md:text-3xl font-black tracking-tight mb-3">No deje pasar el plazo de 60 días hábiles</h2>
         <p class="text-white/70 text-[14.5px] max-w-2xl mx-auto mb-6">Cuéntenos su caso hoy y reciba orientación directa de un abogado laboral de Puerto Montt. Primera evaluación sin costo.</p>
         <div class="flex flex-wrap justify-center gap-3">
-            <a href="https://wa.me/56950129843?text=Hola%2C%20quiero%20una%20evaluaci%C3%B3n%20de%20mi%20caso%20laboral" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fa855] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Escribir por WhatsApp</a>
+            <a href="https://wa.me/56950129843?text=Hola%2C%20quiero%20una%20evaluaci%C3%B3n%20de%20mi%20caso%20laboral" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-6 py-3.5 rounded-xl hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14.5px]"><i class="fab fa-whatsapp text-lg"></i> Escribir por WhatsApp</a>
             <a href="/#herramientas" class="bg-white/10 border border-white/20 text-white font-bold px-6 py-3.5 rounded-xl hover:bg-white/20 transition flex items-center gap-2 text-[14.5px]"><i class="fas fa-clock"></i> Calcular mi plazo legal</a>
         </div>
     </div>
@@ -461,7 +454,7 @@
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
         <div>
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3">
             <p class="text-mac-dark/70 leading-relaxed">Estudio jurídico y LegalTech en Puerto Montt, Región de Los Lagos. Asesoría laboral, civil, inmobiliaria, de familia, sucesoria y peritajes con drones.</p>
             <address class="not-italic text-mac-dark/60 mt-3 leading-relaxed">Benavente 405, Oficina 305<br>Puerto Montt, Chile · CP 5480000<br>Lun a Vie 09:00 - 18:00</address>
         </div>
@@ -486,7 +479,7 @@
             </ul>
         </div>
     </div>
-    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-400">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
+    <div class="border-t border-gray-200/70 py-4 text-center text-[11px] text-gray-600">&copy; 2026 AeroLex. Todos los derechos reservados. La información de esta página es orientativa y no sustituye la asesoría de un abogado.</div>
 </footer>
 
 <script>
@@ -516,7 +509,7 @@
         const d90 = addHabiles(document.getElementById('lab-fecha').value, 90);
         const waMsg = `Hola AeroLex, simulé mi despido laboral: sueldo ${fmt(sueldoRaw)}, ${anios} años, total estimado con recargo ${fmt(total)} (vencimiento base ${d60}).`;
         document.getElementById('lab-calc-out').innerHTML =
-            `<div class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Estimación Total con Recargo Legal</div>` +
+            `<div class="text-[11px] font-bold uppercase tracking-wider text-gray-600">Estimación Total con Recargo Legal</div>` +
             `<div class="text-3xl font-black text-mac-dark mt-0.5">${fmt(total)}</div>` +
             `<div class="mt-2 grid grid-cols-3 gap-2 text-[12px] bg-slate-50 p-2.5 rounded-xl border border-gray-200/70">` +
                 `<div><span class="text-gray-500 block">Años servicio</span><strong>${fmt(baseAnios)}</strong></div>` +
@@ -527,7 +520,7 @@
                 `<div><i class="fas fa-clock text-red-600 mr-1"></i> Tope 60 días hábiles (directo): <strong>${d60}</strong></div>` +
                 `<div><i class="fas fa-shield-halved text-emerald-600 mr-1"></i> Tope máx. 90 días (con IPT): <strong>${d90}</strong></div>` +
             `</div>` +
-            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="mt-4 w-full bg-[#25D366] hover:bg-[#1fa855] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Revisar cálculo con abogado</a>`;
+            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="mt-4 w-full bg-[#25D366] hover:bg-[#1fc45d] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Revisar cálculo con abogado</a>`;
     }
     ['lab-sueldo', 'lab-anios', 'lab-causal', 'lab-fecha', 'lab-aviso'].forEach(id => {
         const el = document.getElementById(id);

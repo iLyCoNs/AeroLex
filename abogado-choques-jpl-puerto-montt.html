@@ -31,15 +31,8 @@
     <meta name="twitter:title" content="Abogado Choques y Policía Local Puerto Montt | AeroLex">
     <meta name="twitter:description" content="Indemnización por daños vehiculares, lucro cesante y defensa por infracciones de tránsito ante los JPL de Puerto Montt.">
     <meta name="twitter:image" content="https://aerolex.cl/logo.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    </noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/public.css" as="style">
     <link rel="stylesheet" href="/assets/public.css">
     <style>
         body { background-color:#F9FAFB; color:#1D1D1F; -webkit-font-smoothing:antialiased; }
@@ -95,14 +88,14 @@
       ]
     }
     </script>
-    <script src="/assets/aerolex-tracking.js" defer></script>
+    <script src="/assets/aerolex-tracking.min.js" defer></script>
 </head>
 <body>
 
 <header class="sticky top-0 z-40 glass border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
         <a href="/" class="flex items-center shrink-0" title="AeroLex - Abogados Puerto Montt">
-            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" class="h-9 w-auto">
+            <img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" class="h-9 w-auto">
         </a>
         <nav class="hidden md:flex items-center gap-1 text-[13px] font-semibold text-mac-dark/80" aria-label="Navegación principal">
             <a href="/" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Inicio</a>
@@ -111,7 +104,7 @@
             <a href="/#soy-cliente" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Soy Cliente</a>
             <a href="/#contacto" class="px-3 py-2 rounded-full hover:bg-white/80 transition">Contacto</a>
         </nav>
-        <a href="https://wa.me/56950129843?text=Hola%2C%20tuve%20un%20choque%20o%20citaci%C3%B3n%20al%20Juzgado%20de%20Polic%C3%ADa%20Local%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 whitespace-nowrap">
+        <a href="https://wa.me/56950129843?text=Hola%2C%20tuve%20un%20choque%20o%20citaci%C3%B3n%20al%20Juzgado%20de%20Polic%C3%ADa%20Local%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] text-[12.5px] font-bold px-4 py-2 rounded-full shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 whitespace-nowrap">
             <i class="fab fa-whatsapp text-sm"></i> Consultar choque / parte
         </a>
     </div>
@@ -139,7 +132,7 @@
             <a href="#simulador-jpl" class="bg-mac-dark text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-black transition flex items-center gap-2 text-[14px]">
                 <i class="fas fa-stopwatch"></i> Calcular plazo de comparendo JPL
             </a>
-            <a href="https://wa.me/56950129843?text=Hola%2C%20me%20chocaron%20y%20necesito%20cobrar%20los%20da%C3%B1os%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-white font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fa855] transition flex items-center gap-2 text-[14px]">
+            <a href="https://wa.me/56950129843?text=Hola%2C%20me%20chocaron%20y%20necesito%20cobrar%20los%20da%C3%B1os%20en%20Puerto%20Montt" target="_blank" rel="noopener" class="bg-[#25D366] text-[#052e16] font-bold px-5 py-3 rounded-xl shadow-md hover:bg-[#1fc45d] transition flex items-center gap-2 text-[14px]">
                 <i class="fab fa-whatsapp text-base"></i> Enviar parte policial
             </a>
         </div>
@@ -191,8 +184,8 @@
 <section class="max-w-6xl mx-auto px-4 pb-12">
     <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-6">Preguntas frecuentes sobre choques en Puerto Montt</h2>
     <div class="space-y-3 max-w-4xl">
-        <details class="glass rounded-2xl p-5 shadow-sm group"><summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué pasa si quien me chocó no tenía seguro o no era el dueño del vehículo?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary><p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Conforme al artículo 169 de la Ley de Tránsito (18.290), el propietario inscrito del vehículo responde solidariamente por los daños causados por el conductor, salvo que acredite que le fue tomado sin su conocimiento ni autorización. Eso permite demandar y embargar al dueño del automóvil.</p></details>
-        <details class="glass rounded-2xl p-5 shadow-sm group"><summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué documentos debo reunir justo después del choque?<i class="fas fa-chevron-down chev text-gray-400 text-xs transition-transform"></i></summary><p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Constancia o parte de Carabineros, fotos de posición de los vehículos y patentes, grabación de cámaras cercanas, datos de testigos, certificados médicos si hubo lesiones (para SOAP) y al menos dos presupuestos formales de reparación.</p></details>
+        <details class="glass rounded-2xl p-5 shadow-sm group"><summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué pasa si quien me chocó no tenía seguro o no era el dueño del vehículo?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary><p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Conforme al artículo 169 de la Ley de Tránsito (18.290), el propietario inscrito del vehículo responde solidariamente por los daños causados por el conductor, salvo que acredite que le fue tomado sin su conocimiento ni autorización. Eso permite demandar y embargar al dueño del automóvil.</p></details>
+        <details class="glass rounded-2xl p-5 shadow-sm group"><summary class="flex items-center justify-between gap-4 font-bold text-[14.5px] text-mac-dark">¿Qué documentos debo reunir justo después del choque?<i class="fas fa-chevron-down chev text-gray-600 text-xs transition-transform"></i></summary><p class="mt-3 pt-3 border-t border-gray-100 text-[13.5px] text-mac-dark/70 leading-relaxed">Constancia o parte de Carabineros, fotos de posición de los vehículos y patentes, grabación de cámaras cercanas, datos de testigos, certificados médicos si hubo lesiones (para SOAP) y al menos dos presupuestos formales de reparación.</p></details>
     </div>
 </section>
 </article>
@@ -200,7 +193,7 @@
 
 <footer class="border-t border-gray-200/70 bg-white/70">
     <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-[13px]">
-        <div><img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="560" height="192" loading="lazy" class="h-9 w-auto mb-3"><address class="not-italic text-mac-dark/60 mt-3">Benavente 405, Oficina 305 · Puerto Montt</address></div>
+        <div><img src="/assets/logo.webp" alt="AeroLex - Abogados en Puerto Montt" width="284" height="98" loading="lazy" class="h-9 w-auto mb-3"><address class="not-italic text-mac-dark/60 mt-3">Benavente 405, Oficina 305 · Puerto Montt</address></div>
         <div><h2 class="font-extrabold text-mac-dark mb-3 text-[14px]">Guías por materia</h2><ul class="space-y-2 text-mac-dark/70"><li><a href="/abogado-choques-jpl-puerto-montt" aria-current="page">Choques y Policía Local</a></li><li><a href="/abogado-laboral-puerto-montt">Abogado laboral</a></li><li><a href="/abogado-arriendos-puerto-montt">Abogado de arriendos</a></li><li><a href="/como-saber-si-tengo-demanda-puerto-montt">¿Tengo demanda en PJUD?</a></li><li><a href="/abogado-deudas-embargos-puerto-montt">Deudas y embargos</a></li></ul></div>
         <div><h2 class="font-extrabold text-mac-dark mb-3 text-[14px]">Contacto</h2><ul class="space-y-2 text-mac-dark/70"><li><a href="https://wa.me/56950129843" target="_blank" rel="noopener"><i class="fab fa-whatsapp text-green-600 mr-2"></i>+56 9 5012 9843</a></li><li><a href="https://maps.app.goo.gl/daPMrkgsyKduuDuS8" target="_blank" rel="noopener"><i class="fas fa-location-dot mr-2"></i>Benavente 405, Of. 305, Puerto Montt</a></li></ul></div>
     </div>
@@ -227,11 +220,11 @@
         const limit = subHabiles(document.getElementById('jpl-fecha').value, 3);
         const waMsg = `Hola AeroLex, calculé indemnización JPL en ${fmt(total)} y comparendo próximo (${document.getElementById('jpl-fecha').value}). Necesito patrocinio para notificar a tiempo.`;
         document.getElementById('jpl-out').innerHTML =
-            `<div class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Indemnización Civil Total Demandable</div>` +
+            `<div class="text-[11px] font-bold uppercase tracking-wider text-gray-600">Indemnización Civil Total Demandable</div>` +
             `<div class="text-3xl font-black text-mac-dark mt-0.5">${fmt(total)}</div>` +
             `<div class="mt-3 text-[13px] bg-red-50 border border-red-200/80 text-red-900 rounded-xl p-3"><i class="fas fa-bell mr-1 text-red-600"></i> Último día para que receptor <strong>notifique</strong> la demanda civil (3 días hábiles antes): <strong>${limit}</strong>.</div>` +
             `<p class="text-[12px] text-gray-600 mt-2">Si el plazo ya está encima, podemos pedir nuevo día y hora ante el JPL antes del comparendo.</p>` +
-            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="mt-4 w-full bg-[#25D366] hover:bg-[#1fa855] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Coordinar demanda JPL</a>`;
+            `<a href="https://wa.me/56950129843?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="mt-4 w-full bg-[#25D366] hover:bg-[#1fc45d] text-white font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-[13px]"><i class="fab fa-whatsapp"></i> Coordinar demanda JPL</a>`;
     }
     ['jpl-fecha', 'jpl-taller', 'jpl-lucro', 'jpl-moral'].forEach(id => {
         const el = document.getElementById(id);

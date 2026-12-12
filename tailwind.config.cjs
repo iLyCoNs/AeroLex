@@ -14,7 +14,7 @@ module.exports = {
     './assets/home-core.js'
   ],
   theme: { extend: {
-    colors: { 'mac-bg': '#F9FAFB', 'mac-dark': '#1D1D1F', 'mac-accent': '#788C9F' },
-    fontFamily: { sans: ['-apple-system', 'BlinkMacSystemFont', '"Inter"', 'sans-serif'] }
+    colors: { 'mac-bg': '#F9FAFB', 'mac-dark': '#1D1D1F', 'mac-accent': '#4A6075' },
+    fontFamily: { sans: ['"Inter"', '"Inter Fallback"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'] }
   } }
 };

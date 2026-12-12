@@ -41,12 +41,16 @@ for (const url of urls) {
   }
 }
 
-// Validate external deferred home runtime & tracking + WebP logo + 6 Word templates
+// Validate external deferred home runtime & minified assets + self-hosted fonts + WebP logo + 6 Word templates
 assert(fs.existsSync('assets/home-core.js'), 'assets/home-core.js must exist');
 new vm.Script(fs.readFileSync('assets/home-core.js', 'utf8'), { filename: 'assets/home-core.js' });
+assert(fs.existsSync('assets/home-app.min.js') && fs.statSync('assets/home-app.min.js').size > 20000, 'assets/home-app.min.js must exist');
+new vm.Script(fs.readFileSync('assets/home-app.min.js', 'utf8'), { filename: 'assets/home-app.min.js' });
 assert(fs.existsSync('assets/aerolex-tracking.js'), 'assets/aerolex-tracking.js must exist');
-new vm.Script(fs.readFileSync('assets/aerolex-tracking.js', 'utf8'), { filename: 'assets/aerolex-tracking.js' });
-assert(fs.existsSync('assets/logo.webp') && fs.statSync('assets/logo.webp').size < 60000, 'lightweight WebP logo required');
+assert(fs.existsSync('assets/aerolex-tracking.min.js'), 'assets/aerolex-tracking.min.js must exist');
+new vm.Script(fs.readFileSync('assets/aerolex-tracking.min.js', 'utf8'), { filename: 'assets/aerolex-tracking.min.js' });
+assert(fs.existsSync('assets/logo.webp') && fs.statSync('assets/logo.webp').size < 20000, 'lightweight <=20KB WebP logo required');
+assert(fs.existsSync('assets/fonts/inter-latin.woff2') && fs.existsSync('assets/fonts/fa-solid-900.woff2'), 'self-hosted fonts required');
 for (const docx of [
   'plantillas/poder-simple-chile-aerolex.docx',
   'plantillas/contrato-arriendo-ley-21461-puerto-montt.docx',
